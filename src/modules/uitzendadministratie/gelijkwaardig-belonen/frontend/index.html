@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gelijkwaardig Belonen</title>
+    <link rel="stylesheet" href="/gelijkwaardig-belonen/assets/styles.css?v=3" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <div>
+          <p class="eyebrow">Uitzendadministratie</p>
+          <h1>Gelijkwaardig Belonen</h1>
+          <p class="subtitle">Vergelijk arbeidsvoorwaarden voor een concrete functie en werkweek.</p>
+        </div>
+        <div class="header-actions">
+          <span id="apiStatus" class="status-chip pending">Bronnen laden</span>
+          <button id="refreshButton" class="icon-button" type="button" title="Bedrijven opnieuw ophalen" aria-label="Bedrijven opnieuw ophalen">&#8635;</button>
+        </div>
+      </header>
+
+      <section class="comparison-band" aria-labelledby="profilesTitle">
+        <div class="section-heading">
+          <div>
+            <p class="step-label">Stap 1</p>
+            <h2 id="profilesTitle">Kies de arbeidsvoorwaarden</h2>
+          </div>
+          <button id="swapButton" class="secondary-button" type="button">Wissel zijden</button>
+        </div>
+        <div class="profile-grid">
+          <fieldset class="profile-column">
+            <legend>Eigen pakket</legend>
+            <div class="catalog-selection">
+              <label>Cao of regeling<select id="leftCao"></select></label>
+              <label>Klant of profiel
+                <input id="leftProfileSearch" class="profile-search" type="search" placeholder="Zoek klant binnen deze cao" autocomplete="off" />
+                <select id="leftProfile"></select>
+              </label>
+            </div>
+            <p id="leftProfileMeta" class="field-meta"></p>
+            <div class="selection-grid">
+              <label>Functie<select id="leftFunction"></select></label>
+              <label>Schaal<select id="leftGroup"></select></label>
+              <label>Trede<select id="leftStep"></select></label>
+            </div>
+            <p id="leftWage" class="wage-line">Uurloon: -</p>
+          </fieldset>
+
+          <div class="versus" aria-hidden="true">ten opzichte van</div>
+
+          <fieldset class="profile-column target-column">
+            <legend>Te evenaren pakket</legend>
+            <div class="catalog-selection">
+              <label>Cao of regeling<select id="rightCao"></select></label>
+              <label>Klant of profiel
+                <input id="rightProfileSearch" class="profile-search" type="search" placeholder="Zoek klant binnen deze cao" autocomplete="off" />
+                <select id="rightProfile"></select>
+              </label>
+            </div>
+            <p id="rightProfileMeta" class="field-meta"></p>
+            <div class="selection-grid">
+              <label>Functie<select id="rightFunction"></select></label>
+              <label>Schaal<select id="rightGroup"></select></label>
+              <label>Trede<select id="rightStep"></select></label>
+            </div>
+            <p id="rightWage" class="wage-line">Uurloon: -</p>
+          </fieldset>
+        </div>
+        <div class="comparison-direction" aria-live="polite">
+          <span>Wij betalen volgens</span><strong id="directionOwn">Eigen pakket</strong><span>en toetsen dit aan minimaal</span><strong id="directionTarget">Te evenaren pakket</strong>
+        </div>
+      </section>
+
+      <section class="workweek-section" aria-labelledby="weekTitle">
+        <div class="section-heading">
+          <div>
+            <p class="step-label">Stap 2</p>
+            <h2 id="weekTitle">Medewerker en voorbeeldweek</h2>
+          </div>
+          <div class="week-actions">
+            <strong id="weekHours">0 uur</strong>
+            <button id="resetWeekButton" class="secondary-button" type="button">Standaardweek</button>
+            <button id="addShiftButton" class="primary-button" type="button">+ Dienst</button>
+          </div>
+        </div>
+        <div class="person-context">
+          <label>Naam medewerker<input id="employeeName" autocomplete="name" placeholder="Naam voor de uitleg" /></label>
+          <label>Start plaatsing<input id="placementStart" type="date" /></label>
+          <label>Verwacht einde<input id="placementEnd" type="date" /></label>
+          <label>Leeftijd op 1 januari<input id="employeeAge" type="number" min="15" max="80" step="1" placeholder="Bijv. 54" /></label>
+          <label>Dienstjaren relevant<input id="serviceYears" type="number" min="0" max="65" step="0.5" placeholder="Bijv. 12" /></label>
+        </div>
+        <div class="shift-table-wrap">
+          <table class="shift-table">
+            <thead><tr><th>Dag</th><th>Van</th><th>Tot</th><th>Pauze</th><th>Bijzonderheid</th><th><span class="sr-only">Verwijderen</span></th></tr></thead>
+            <tbody id="shiftRows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="results-section" aria-labelledby="resultTitle">
+        <div class="section-heading">
+          <div>
+            <p class="step-label">Stap 3</p>
+            <h2 id="resultTitle">Vergelijking</h2>
+          </div>
+          <span id="calculationState" class="calculation-state">Wacht op keuzes</span>
+        </div>
+
+        <div id="resultSummary" class="result-summary" hidden>
+          <div class="result-verdict">
+            <span id="resultStatus" class="status-chip"></span>
+            <div>
+              <p class="summary-label">Rekenkundige ondergrens bij dit rooster</p>
+              <strong id="adviceHourly" class="advice-main">-</strong>
+            </div>
+          </div>
+          <div class="advice-metrics">
+            <div><span>Per week</span><strong id="adviceWeekly">-</strong></div>
+            <div><span>Per maand</span><strong id="adviceMonthly">-</strong></div>
+            <div><span>Per jaar</span><strong id="adviceAnnual">-</strong></div>
+          </div>
+        </div>
+
+        <div id="emptyResult" class="empty-result">Kies aan beide kanten een profiel, functie of schaal en trede.</div>
+
+        <div id="resultDetails" hidden>
+          <section class="action-section" aria-labelledby="actionTitle">
+            <div>
+              <p class="summary-label">Wat moet ik hiermee?</p>
+              <h3 id="actionTitle">Volgende stap</h3>
+            </div>
+            <p id="actionText"></p>
+          </section>
+
+          <section class="week-map-section" aria-labelledby="weekMapTitle">
+            <div class="subsection-heading">
+              <div>
+                <h3 id="weekMapTitle">Toeslagenkaart: hele week</h3>
+                <p id="weekMapSummary" class="section-note">Vergelijk bekende toeslagpercentages voor ieder uur van de week.</p>
+                <div class="week-map-value-key"><span><b>E</b> <span id="weekMapOwnKey">Eigen pakket</span></span><span><b>T</b> <span id="weekMapTargetKey">Te evenaren pakket</span></span></div>
+              </div>
+              <div class="timeline-legend" aria-label="Legenda toeslagenkaart">
+                <span><i class="legend-swatch target-higher"></i>Te evenaren hoger</span>
+                <span><i class="legend-swatch own-higher"></i>Eigen hoger</span>
+                <span><i class="legend-swatch equal"></i>Gelijk</span>
+                <span><i class="legend-swatch scheduled"></i>Ingepland</span>
+              </div>
+            </div>
+            <div class="week-map-scroll"><div id="weekMapRows" class="week-map-grid"></div></div>
+            <p class="week-map-footnote">Elk vak is een klokuur. De blauwe rand markeert een uur uit het ingevulde rooster. Overwerk, feestdagen en andere roosterafhankelijke regels worden alleen bij die ingeplande uren doorgerekend.</p>
+          </section>
+
+          <section class="timeline-section" aria-labelledby="timelineTitle">
+            <div class="subsection-heading">
+              <div>
+                <h3 id="timelineTitle">Ingeplande uren</h3>
+                <p id="timelineSummary" class="section-note"></p>
+              </div>
+              <div class="timeline-legend" aria-label="Legenda">
+                <span><i class="legend-swatch target-higher"></i>Te evenaren hoger</span>
+                <span><i class="legend-swatch own-higher"></i>Eigen hoger</span>
+                <span><i class="legend-swatch equal"></i>Gelijk</span>
+                <span><i class="legend-swatch review"></i>Broncontrole</span>
+              </div>
+            </div>
+            <div class="timeline-head"><span></span><span id="timelineOwnHeading">Eigen toeslag</span><span id="timelineTargetHeading">Te evenaren toeslag</span></div>
+            <div id="timelineRows" class="timeline-rows"></div>
+            <p class="timeline-footnote">Kleuren vergelijken het toeslagpercentage op hetzelfde uur. Een hoger loon op maandag verbergt daardoor geen lager zondagpercentage.</p>
+          </section>
+
+          <section class="employee-section" aria-labelledby="employeeTitle">
+            <div class="subsection-heading">
+              <div>
+                <p class="summary-label">Uitleg aan de medewerker</p>
+                <h3 id="employeeTitle">Wat betekent dit in deze voorbeeldweek?</h3>
+              </div>
+              <button id="copyExplanationButton" class="secondary-button" type="button">Kopieer uitleg</button>
+            </div>
+            <p id="employeeExplanation"></p>
+          </section>
+
+          <div class="detail-grid">
+            <section class="detail-section">
+              <div class="subsection-heading compact-heading">
+                <div><h3>Totale pakketwaarde</h3><p class="section-note">Jaarwaarde op basis van de gekozen week.</p></div>
+              </div>
+              <div class="table-wrap">
+                <table class="difference-table">
+                  <thead><tr><th>Onderdeel</th><th id="leftResultHeading">Eigen</th><th id="rightResultHeading">Te evenaren</th><th>Te evenaren min eigen</th></tr></thead>
+                  <tbody id="differenceRows"></tbody>
+                </table>
+              </div>
+            </section>
+            <section class="detail-section checks-section">
+              <h3>Beoordeling</h3>
+              <div id="checkRows" class="check-list"></div>
+            </section>
+          </div>
+
+          <section class="coverage-section" aria-labelledby="coverageTitle">
+            <div class="subsection-heading">
+              <div><p class="summary-label">Volledigheid van het dossier</p><h3 id="coverageTitle">Dekkingsregister arbeidsvoorwaarden</h3></div>
+              <span id="coverageStatus" class="status-chip"></span>
+            </div>
+            <div class="table-wrap">
+              <table class="coverage-table">
+                <thead><tr><th>Onderwerp</th><th id="coverageOwnHeading">Eigen pakket</th><th id="coverageTargetHeading">Te evenaren pakket</th><th>Verwerking</th></tr></thead>
+                <tbody id="coverageRows"></tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="pensionSection" class="pension-section">
+            <div class="pension-intro">
+              <p class="summary-label">Begrip uitgelegd</p>
+              <h3>Werkgeverswaarde pensioen</h3>
+              <p>Dit is een schatting van wat de werkgever jaarlijks aan pensioenpremie bijdraagt. Het is geen nettoloon en wordt niet rechtstreeks uitbetaald. De berekening gebruikt het pensioengevend loon boven de franchise.</p>
+            </div>
+            <div id="pensionRows" class="pension-grid"></div>
+            <details id="pensionCalculation" class="pension-calculation">
+              <summary>Bekijk pensioenberekening en compensatiestap</summary>
+              <p class="calculation-intro">Dit is het volledige rekenspoor van deze vergelijking. De bedragen zijn bruto werkgeverswaarden; controlepunten uit de bron blijven afzonderlijk zichtbaar.</p>
+              <div id="pensionCalculationRows" class="pension-calculation-grid"></div>
+              <div id="pensionCompensationRows" class="pension-compensation"></div>
+            </details>
+          </section>
+
+          <details id="reviewSection" class="review-section" hidden>
+            <summary><span id="reviewTitle">Handmatig controleren</span><span id="reviewCount" class="count-badge"></span></summary>
+            <div id="reviewRows" class="review-groups"></div>
+          </details>
+
+          <details id="acknowledgedSection" class="acknowledged-section" hidden>
+            <summary><span>Geaccordeerde broncontroles</span><span id="acknowledgedCount" class="count-badge"></span></summary>
+            <div id="acknowledgedRows" class="review-groups"></div>
+          </details>
+
+          <details class="assumptions-section">
+            <summary>Bronnen, aannames en rekenwijze</summary>
+            <div id="sourceRows" class="source-grid"></div>
+            <p>De gekozen week wordt 52 keer doorgerekend. Per kwartier geldt de hoogste automatisch herkende toeslag. Reiskosten, persoonsgebonden verlof en niet herkende vrije tekst tellen niet automatisch mee.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <script src="/gelijkwaardig-belonen/assets/app.js?v=6"></script>
+  </body>
+</html>

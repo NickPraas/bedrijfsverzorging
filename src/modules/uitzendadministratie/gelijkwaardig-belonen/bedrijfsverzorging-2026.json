@@ -1,0 +1,186 @@
+{
+  "id": "cao-bedrijfsverzorgingsdiensten-2026",
+  "sourceType": "builtin-cao",
+  "title": "Cao Bedrijfsverzorgingsdiensten 2025-2027",
+  "companyName": "AB Midden Nederland",
+  "caoName": "Bedrijfsverzorgingsdiensten",
+  "validFrom": "2026-01-01",
+  "validTo": "2026-12-31",
+  "source": {
+    "label": "Cao Bedrijfsverzorgingsdiensten 2025-2027, versie 30-03-2026",
+    "publishedAt": "2026-03-30",
+    "url": "https://www.fnv.nl/getmedia/a4bebe64-9836-4b50-a1ad-fdb749999dc8/913-bedrijfsverzorgingsdiensten-cao-2022-2023-v300522.pdf?ext=.pdf",
+    "salaryTablePages": [67, 68, 69, 70, 71, 72]
+  },
+  "workingHoursPerWeek": 37.5,
+  "normalHoursPerDay": 7.5,
+  "overtimeAfterHoursPerDay": 10,
+  "holidayAllowancePercent": 8.25,
+  "vacationHoursPerYear": 195,
+  "holidayCountPerYear": 7,
+  "paidBreaks": false,
+  "pension": {
+    "hasPension": true,
+    "name": "BPL Pensioen",
+    "employerPercent": 19.09,
+    "franchise": 17283,
+    "maximumPensionableSalary": 79409,
+    "correctionFactor": 0.853,
+    "pensionableEarnings": ["CAOWageTable", "CAOAllowances", "CAOHoliday", "CAOHolidayAllowance", "CAOPayments"],
+    "sourceUrl": "https://www.bplpensioen.nl/nieuws/pensioenen-gaan-omhoog-premie-en-opbouwpercentage-blijven-gelijk-in-2026"
+  },
+  "sickPay": [
+    { "period": "week 1 t/m 26", "percentage": 100 },
+    { "period": "week 27 t/m 52", "percentage": 90 },
+    { "period": "week 53 t/m 104", "percentage": 75, "maximumPercentage": 85, "condition": "85% bij voldoende medewerking aan re-integratie" }
+  ],
+  "conditionalLeaveRules": [
+    { "id": "vitaliteit-50-54", "label": "Vitaliteitsdagen 50 tot 55 jaar", "hours": 22.5, "ageFrom": 50, "ageTo": 54, "conditions": ["Toegekend vanaf het kalenderjaar na het bereiken van de leeftijd; vervalt bij niet-opname in hetzelfde kalenderjaar."] },
+    { "id": "vitaliteit-55-59", "label": "Vitaliteitsdagen 55 tot 60 jaar", "hours": 30, "ageFrom": 55, "ageTo": 59, "conditions": ["Toegekend vanaf het kalenderjaar na het bereiken van de leeftijd; vervalt bij niet-opname in hetzelfde kalenderjaar."] },
+    { "id": "vitaliteit-60-62", "label": "Vitaliteitsdagen 60 tot 63 jaar", "hours": 37.5, "ageFrom": 60, "ageTo": 62, "conditions": ["Toegekend vanaf het kalenderjaar na het bereiken van de leeftijd; vervalt bij niet-opname in hetzelfde kalenderjaar."] },
+    { "id": "vitaliteit-63", "label": "Vitaliteitsdagen 63 jaar", "hours": 45, "ageFrom": 63, "ageTo": 63, "conditions": ["Toegekend vanaf het kalenderjaar na het bereiken van de leeftijd; vervalt bij niet-opname in hetzelfde kalenderjaar."] },
+    { "id": "vitaliteit-64-plus", "label": "Vitaliteitsdagen vanaf 64 jaar", "hours": 52.5, "ageFrom": 64, "conditions": ["Toegekend vanaf het kalenderjaar na het bereiken van de leeftijd; vervalt bij niet-opname in hetzelfde kalenderjaar."] }
+  ],
+  "entitlements": [
+    { "id": "vitaliteitsdagen", "category": "personal-leave", "label": "Vitaliteitsdagen", "summary": "3 tot 7 betaalde dagen per jaar vanaf 50 jaar", "mode": "conditional", "conditions": ["Artikel 30A; leeftijd op 1 januari is bepalend voor deze berekening."] },
+    { "id": "seniorenregeling-i", "category": "personal-leave", "label": "Seniorenregeling I", "summary": "Korter werken vanaf AOW-5; vanaf 2027 AOW-4", "mode": "conditional", "conditions": ["Artikel 34; onder meer 10 kalenderjaren dienstverband en 260 gewerkte weken vereist."] },
+    { "id": "seniorenregeling-ii", "category": "personal-leave", "label": "Seniorenregeling II", "summary": "Vanaf 2027 voor bedrijfsverzorgers: 80% werken, 90% loon, 100% pensioen", "mode": "conditional", "conditions": ["Artikel 34; minimaal 10 dienstjaren als bedrijfsverzorger en vanaf AOW-5."] },
+    { "id": "kort-verzuim", "category": "special-leave", "label": "Kort verzuim", "summary": "Doorbetaald verlof per gebeurtenis", "mode": "conditional", "conditions": ["Artikel 23; omvang verschilt per gebeurtenis."] },
+    { "id": "ziekte-1", "category": "sick-pay", "label": "Ziekte week 1 t/m 26", "summary": "100% loon", "mode": "conditional", "conditions": ["Artikel 37; verzuimprotocol en re-integratievoorwaarden gelden."] },
+    { "id": "ziekte-2", "category": "sick-pay", "label": "Ziekte week 27 t/m 52", "summary": "90%, mogelijk 100% met SAZAS Pluspakket", "mode": "conditional", "conditions": ["Artikel 37."] },
+    { "id": "ziekte-3", "category": "sick-pay", "label": "Ziekte week 53 t/m 104", "summary": "75%, 85% bij voldoende re-integratie; mogelijke aanvullende dekking", "mode": "conditional", "conditions": ["Artikel 37."] },
+    { "id": "kilometervergoeding", "category": "reimbursements", "label": "Eigen vervoer", "summary": "€ 0,30 per kilometer vanaf 1 januari 2026", "mode": "conditional", "conditions": ["Artikel 20; doelgroep en feitelijke afstand bepalen de aanspraak."] },
+    { "id": "thuiswerkvergoeding", "category": "reimbursements", "label": "Thuiswerkvergoeding", "summary": "Fiscale vrijstelling per thuiswerkdag", "mode": "conditional", "conditions": ["Artikel 20; niet samen met woon-werkvergoeding op dezelfde dag."] },
+    { "id": "bereikbaarheidsdienst", "category": "other", "label": "Bereikbaarheidsdienst", "summary": "Eén compensatie-uur per dag bereikbaarheidsdienst", "mode": "conditional", "conditions": ["Artikel 19; weekend- en feestdagregels werken door."] },
+    { "id": "werkkleding", "category": "other", "label": "Werkkleding", "summary": "Pakket tot maximaal € 150 inclusief btw per kalenderjaar", "mode": "conditional", "conditions": ["Artikel 22; voor directe werknemers."] },
+    { "id": "scholing", "category": "sustainable", "label": "Scholing en duurzame inzetbaarheid", "summary": "Aanspraken volgens cao en functie", "mode": "conditional", "conditions": ["Vaststellen op basis van de concrete opleiding en doelgroep."] },
+    { "id": "sazas", "category": "insurance", "label": "SAZAS Pluspakket of gelijkwaardige aanspraken", "summary": "Aanvullingen bij arbeidsongeschiktheid", "mode": "conditional", "conditions": ["Artikel 37; deelname en re-integratievoorwaarden bepalen de aanspraak."] }
+  ],
+  "sourceCoverage": {
+    "workingTime": true,
+    "allowances": true,
+    "vacation": true,
+    "specialLeave": true,
+    "sickPay": true,
+    "reimbursements": true,
+    "sustainable": true,
+    "insurance": true,
+    "other": true,
+    "pension": true
+  },
+  "functions": [
+    { "id": "senior-relatiebeheerder", "title": "Senior relatiebeheerder", "groupId": "scale-9" },
+    { "id": "hrm-adviseur-externe-contacten", "title": "HRM-adviseur (externe contacten)", "groupId": "scale-9" },
+    { "id": "personeelsbeheerder", "title": "Personeelsbeheerder", "groupId": "scale-9" },
+    { "id": "medewerker-marketingcommunicatie", "title": "Medewerker marketingcommunicatie", "groupId": "scale-9" },
+    { "id": "personeelsfunctionaris", "title": "Personeelsfunctionaris", "groupId": "scale-9" },
+    { "id": "relatiebeheerder", "title": "Relatiebeheerder", "groupId": "scale-8" },
+    { "id": "ict-medewerker", "title": "ICT-medewerker", "groupId": "scale-8" },
+    { "id": "projectcoordinator", "title": "Projectcoordinator", "groupId": "scale-8" },
+    { "id": "directiesecretaresse", "title": "Directiesecretaresse", "groupId": "scale-8" },
+    { "id": "junior-relatiebeheerder", "title": "Junior relatiebeheerder", "groupId": "scale-7" },
+    { "id": "planner", "title": "Planner", "groupId": "scale-7" },
+    { "id": "financieel-administrateur", "title": "Financieel administrateur", "groupId": "scale-7" },
+    { "id": "salarisadministrateur", "title": "Salarisadministrateur", "groupId": "scale-7" },
+    { "id": "verzuimcoordinator", "title": "Verzuimcoordinator", "groupId": "scale-7" },
+    { "id": "bedrijfsverzorger", "title": "Bedrijfsverzorger", "groupId": "scale-6" },
+    { "id": "teamchef", "title": "Teamchef", "groupId": "scale-6" },
+    { "id": "meewerkend-uitvoerder", "title": "Meewerkend uitvoerder", "groupId": "scale-6" },
+    { "id": "medewerker-pr-communicatie", "title": "Medewerker PR en communicatie", "groupId": "scale-6" },
+    { "id": "medewerker-financiele-administratie", "title": "Medewerker financiele administratie", "groupId": "scale-6" },
+    { "id": "secretaresse", "title": "Secretaresse", "groupId": "scale-6" },
+    { "id": "medewerker-salarisadministratie", "title": "Medewerker salarisadministratie", "groupId": "scale-6" },
+    { "id": "bedrijfsverzorger-a", "title": "Bedrijfsverzorger A", "groupId": "scale-5" },
+    { "id": "monteur-onderhoud-materieel", "title": "Monteur onderhoud materieel", "groupId": "scale-5" },
+    { "id": "voorman", "title": "Voorman", "groupId": "scale-5" },
+    { "id": "allround-hovenier", "title": "Allround hovenier", "groupId": "scale-5" },
+    { "id": "allround-dierverzorger", "title": "Allround dierverzorger", "groupId": "scale-5" },
+    { "id": "administratief-vestigingsmedewerker", "title": "Administratief vestigingsmedewerker", "groupId": "scale-5" },
+    { "id": "bedrijfsverzorger-b", "title": "Bedrijfsverzorger B", "groupId": "scale-4" },
+    { "id": "chauffeur-binnenland", "title": "Chauffeur binnenland", "groupId": "scale-4" },
+    { "id": "timmerman", "title": "Timmerman", "groupId": "scale-4" },
+    { "id": "administratief-medewerker", "title": "Administratief medewerker", "groupId": "scale-4" },
+    { "id": "telefoniste", "title": "Telefoniste", "groupId": "scale-4" },
+    { "id": "algemeen-medewerker", "title": "Algemeen medewerker", "groupId": "scale-3" },
+    { "id": "hovenier", "title": "Hovenier", "groupId": "scale-3" },
+    { "id": "agrarisch-medewerker", "title": "Agrarisch medewerker", "groupId": "scale-3" },
+    { "id": "teeltmedewerker", "title": "Teeltmedewerker", "groupId": "scale-3" },
+    { "id": "administratief-medewerker-dataverwerking", "title": "Administratief medewerker dataverwerking", "groupId": "scale-3" },
+    { "id": "productiemedewerker", "title": "Productiemedewerker", "groupId": "scale-2" },
+    { "id": "assistent-groenvoorziening", "title": "Assistent groenvoorziening", "groupId": "scale-2" },
+    { "id": "assistent-agrarisch-medewerker", "title": "Assistent agrarisch medewerker", "groupId": "scale-2" },
+    { "id": "assistent-fruitteeltmedewerker", "title": "Assistent fruitteeltmedewerker", "groupId": "scale-2" },
+    { "id": "medewerker-huishoudelijke-dienst", "title": "Medewerker huishoudelijke dienst", "groupId": "scale-2" },
+    { "id": "oogstmedewerker", "title": "Oogstmedewerker", "groupId": "scale-1" }
+  ],
+  "salaryGroups": [
+    {
+      "id": "scale-1", "label": "Schaal 1", "steps": [
+        { "id": "-3", "label": "Aanloop -3", "hourlyWage": 8.94 }, { "id": "-2", "label": "Aanloop -2", "hourlyWage": 11.18 }, { "id": "-1", "label": "Aanloop -1", "hourlyWage": 13.41 },
+        { "id": "0", "label": "Trede 0", "hourlyWage": 14.90 }, { "id": "1", "label": "Trede 1", "hourlyWage": 14.90 }, { "id": "2", "label": "Trede 2", "hourlyWage": 15.15 }, { "id": "3", "label": "Trede 3", "hourlyWage": 15.52 }, { "id": "4", "label": "Trede 4", "hourlyWage": 15.90 }, { "id": "5", "label": "Trede 5", "hourlyWage": 16.29 }, { "id": "6", "label": "Trede 6", "hourlyWage": 16.69 }
+      ]
+    },
+    {
+      "id": "scale-2", "label": "Schaal 2", "steps": [
+        { "id": "-3", "label": "Aanloop -3", "hourlyWage": 9.26 }, { "id": "-2", "label": "Aanloop -2", "hourlyWage": 11.58 }, { "id": "-1", "label": "Aanloop -1", "hourlyWage": 13.90 },
+        { "id": "0", "label": "Trede 0", "hourlyWage": 15.44 }, { "id": "1", "label": "Trede 1", "hourlyWage": 15.85 }, { "id": "2", "label": "Trede 2", "hourlyWage": 16.29 }, { "id": "3", "label": "Trede 3", "hourlyWage": 16.72 }, { "id": "4", "label": "Trede 4", "hourlyWage": 17.17 }, { "id": "5", "label": "Trede 5", "hourlyWage": 17.64 }, { "id": "6", "label": "Trede 6", "hourlyWage": 18.11 }
+      ]
+    },
+    {
+      "id": "scale-3", "label": "Schaal 3", "steps": [
+        { "id": "-3", "label": "Aanloop -3", "hourlyWage": 10.39 }, { "id": "-2", "label": "Aanloop -2", "hourlyWage": 12.99 }, { "id": "-1", "label": "Aanloop -1", "hourlyWage": 15.59 },
+        { "id": "0", "label": "Trede 0", "hourlyWage": 17.32 }, { "id": "1", "label": "Trede 1", "hourlyWage": 17.70 }, { "id": "2", "label": "Trede 2", "hourlyWage": 18.08 }, { "id": "3", "label": "Trede 3", "hourlyWage": 18.48 }, { "id": "4", "label": "Trede 4", "hourlyWage": 18.88 }, { "id": "5", "label": "Trede 5", "hourlyWage": 19.29 }, { "id": "6", "label": "Trede 6", "hourlyWage": 19.72 }
+      ]
+    },
+    {
+      "id": "scale-4", "label": "Schaal 4", "steps": [
+        { "id": "-3", "label": "Aanloop -3", "hourlyWage": 11.12 }, { "id": "-2", "label": "Aanloop -2", "hourlyWage": 13.90 }, { "id": "-1", "label": "Aanloop -1", "hourlyWage": 16.69 },
+        { "id": "0", "label": "Trede 0", "hourlyWage": 18.54 }, { "id": "1", "label": "Trede 1", "hourlyWage": 18.86 }, { "id": "2", "label": "Trede 2", "hourlyWage": 19.19 }, { "id": "3", "label": "Trede 3", "hourlyWage": 19.54 }, { "id": "4", "label": "Trede 4", "hourlyWage": 19.89 }, { "id": "5", "label": "Trede 5", "hourlyWage": 20.26 }, { "id": "6", "label": "Trede 6", "hourlyWage": 20.63 }, { "id": "7", "label": "Trede 7", "hourlyWage": 21.01 }
+      ]
+    },
+    {
+      "id": "scale-5", "label": "Schaal 5", "steps": [
+        { "id": "-3", "label": "Aanloop -3", "hourlyWage": 11.65 }, { "id": "-2", "label": "Aanloop -2", "hourlyWage": 14.57 }, { "id": "-1", "label": "Aanloop -1", "hourlyWage": 17.48 },
+        { "id": "0", "label": "Trede 0", "hourlyWage": 19.42 }, { "id": "1", "label": "Trede 1", "hourlyWage": 19.78 }, { "id": "2", "label": "Trede 2", "hourlyWage": 20.16 }, { "id": "3", "label": "Trede 3", "hourlyWage": 20.54 }, { "id": "4", "label": "Trede 4", "hourlyWage": 20.95 }, { "id": "5", "label": "Trede 5", "hourlyWage": 21.35 }, { "id": "6", "label": "Trede 6", "hourlyWage": 21.74 }, { "id": "7", "label": "Trede 7", "hourlyWage": 22.17 }
+      ]
+    },
+    {
+      "id": "scale-6", "label": "Schaal 6", "steps": [
+        { "id": "-3", "label": "Aanloop -3", "hourlyWage": 12.37 }, { "id": "-2", "label": "Aanloop -2", "hourlyWage": 15.46 }, { "id": "-1", "label": "Aanloop -1", "hourlyWage": 18.56 },
+        { "id": "0", "label": "Trede 0", "hourlyWage": 20.62 }, { "id": "1", "label": "Trede 1", "hourlyWage": 21.01 }, { "id": "2", "label": "Trede 2", "hourlyWage": 21.41 }, { "id": "3", "label": "Trede 3", "hourlyWage": 21.84 }, { "id": "4", "label": "Trede 4", "hourlyWage": 22.26 }, { "id": "5", "label": "Trede 5", "hourlyWage": 22.69 }, { "id": "6", "label": "Trede 6", "hourlyWage": 23.14 }, { "id": "7", "label": "Trede 7", "hourlyWage": 23.58 }
+      ]
+    },
+    {
+      "id": "scale-7", "label": "Schaal 7", "steps": [
+        { "id": "-3", "label": "Aanloop -3", "hourlyWage": 13.51 }, { "id": "-2", "label": "Aanloop -2", "hourlyWage": 16.89 }, { "id": "-1", "label": "Aanloop -1", "hourlyWage": 20.27 },
+        { "id": "0", "label": "Trede 0", "hourlyWage": 22.52 }, { "id": "1", "label": "Trede 1", "hourlyWage": 22.96 }, { "id": "2", "label": "Trede 2", "hourlyWage": 23.42 }, { "id": "3", "label": "Trede 3", "hourlyWage": 23.90 }, { "id": "4", "label": "Trede 4", "hourlyWage": 24.36 }, { "id": "5", "label": "Trede 5", "hourlyWage": 24.85 }, { "id": "6", "label": "Trede 6", "hourlyWage": 25.35 }, { "id": "7", "label": "Trede 7", "hourlyWage": 25.86 }, { "id": "8", "label": "Trede 8", "hourlyWage": 26.37 }
+      ]
+    },
+    {
+      "id": "scale-8", "label": "Schaal 8", "steps": [
+        { "id": "-3", "label": "Aanloop -3", "hourlyWage": 14.79 }, { "id": "-2", "label": "Aanloop -2", "hourlyWage": 18.48 }, { "id": "-1", "label": "Aanloop -1", "hourlyWage": 22.18 },
+        { "id": "0", "label": "Trede 0", "hourlyWage": 24.64 }, { "id": "1", "label": "Trede 1", "hourlyWage": 25.16 }, { "id": "2", "label": "Trede 2", "hourlyWage": 25.70 }, { "id": "3", "label": "Trede 3", "hourlyWage": 26.23 }, { "id": "4", "label": "Trede 4", "hourlyWage": 26.79 }, { "id": "5", "label": "Trede 5", "hourlyWage": 27.35 }, { "id": "6", "label": "Trede 6", "hourlyWage": 27.92 }, { "id": "7", "label": "Trede 7", "hourlyWage": 28.51 }, { "id": "8", "label": "Trede 8", "hourlyWage": 29.11 }, { "id": "9", "label": "Trede 9", "hourlyWage": 29.73 }
+      ]
+    },
+    {
+      "id": "scale-9", "label": "Schaal 9", "steps": [
+        { "id": "-3", "label": "Aanloop -3", "hourlyWage": 16.34 }, { "id": "-2", "label": "Aanloop -2", "hourlyWage": 20.43 }, { "id": "-1", "label": "Aanloop -1", "hourlyWage": 24.52 },
+        { "id": "0", "label": "Trede 0", "hourlyWage": 27.24 }, { "id": "1", "label": "Trede 1", "hourlyWage": 27.90 }, { "id": "2", "label": "Trede 2", "hourlyWage": 28.57 }, { "id": "3", "label": "Trede 3", "hourlyWage": 29.26 }, { "id": "4", "label": "Trede 4", "hourlyWage": 29.96 }, { "id": "5", "label": "Trede 5", "hourlyWage": 30.69 }, { "id": "6", "label": "Trede 6", "hourlyWage": 31.42 }, { "id": "7", "label": "Trede 7", "hourlyWage": 32.18 }, { "id": "8", "label": "Trede 8", "hourlyWage": 32.97 }, { "id": "9", "label": "Trede 9", "hourlyWage": 33.76 }, { "id": "10", "label": "Trede 10", "hourlyWage": 34.56 }
+      ]
+    }
+  ],
+  "allowances": [
+    { "id": "night-00-05", "typeCode": "Irregular", "label": "Nachturen 00:00-05:00", "percentage": 50, "weekdays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "timeFrom": "00:00", "timeTo": "05:00" },
+    { "id": "evening-20-22", "typeCode": "Irregular", "label": "Avonduren 20:00-22:00", "percentage": 35, "weekdays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "timeFrom": "20:00", "timeTo": "22:00" },
+    { "id": "night-22-24", "typeCode": "Irregular", "label": "Nachturen 22:00-24:00", "percentage": 50, "weekdays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "timeFrom": "22:00", "timeTo": "24:00" },
+    { "id": "sunday", "typeCode": "Irregular", "label": "Zondaguren", "percentage": 75, "weekdays": ["Sunday"], "timeFrom": "00:00", "timeTo": "24:00" },
+    { "id": "overtime", "typeCode": "Overtime", "label": "Overwerk boven 10 uur per dag", "percentage": 35, "afterHoursPerDay": 10 },
+    { "id": "holiday", "typeCode": "Holiday", "label": "Feest- en gedenkdag", "percentage": 50 },
+    { "id": "first-christmas", "typeCode": "FirstChristmasDay", "label": "Eerste kerstdag", "percentage": 100 }
+  ],
+  "reviewItems": [
+    { "kind": "policy-note", "category": "Toeslagen", "level": "note", "text": "Toeslagen worden behoudens de cao-uitzonderingen niet gecumuleerd; de hoogste toepasselijke toeslag is gebruikt." },
+    { "kind": "source-condition", "category": "Reiskosten", "level": "review", "text": "Reistijd en kilometervergoeding hangen af van doelgroep en feitelijke reisafstand en zijn niet in de standaardweek gewaardeerd." },
+    { "kind": "source-condition", "category": "Seniorenregeling", "level": "review", "text": "Controleer afzonderlijk of Seniorenregeling I of vanaf 2027 Seniorenregeling II van toepassing is; deze regeling kan niet als een algemeen jaarbedrag worden gemiddeld." }
+  ]
+}

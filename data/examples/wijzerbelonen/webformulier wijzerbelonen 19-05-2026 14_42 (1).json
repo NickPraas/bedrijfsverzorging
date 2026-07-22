@@ -1,0 +1,814 @@
+{
+  "leave": [
+    {
+      "name": "Vakantiedagen",
+      "origin": {
+        "type": "Unknown"
+      },
+      "paidLeave": [
+        {
+          "amount": {
+            "value": 25,
+            "unitCode": "day",
+            "baseAmount": {
+              "unitCode": "Fixed"
+            }
+          },
+          "interval": {
+            "value": 1,
+            "unitCode": "year"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Feestdagen",
+      "origin": {
+        "type": "Unknown"
+      },
+      "holidays": [
+        {
+          "amount": {
+            "value": 8,
+            "unitCode": "Day",
+            "baseAmount": {
+              "unitCode": "Fixed"
+            }
+          },
+          "interval": {
+            "value": 1,
+            "unitCode": "Year"
+          },
+          "conditions": [
+            {
+              "conditionType": "Text",
+              "description": "Voorwaarden voor het genieten van een feestdag: Goede Vrijdag is geen verplichte vrije dag, tenzij dit bedrijfsspecifiek is geregeld.\nWerken op een feestdag levert een toeslag op van 150% van het uurloon.\nDe cao bepaalt dat feestdagen die op een doordeweekse dag vallen, in principe vrije dagen zijn met doorbetaling van het loon."
+            },
+            {
+              "conditionType": "Text",
+              "description": "Feestdagen die niet elk jaar worden toegekend, en hun voorwaarden: Bevrijdingsdag eenmaal per 5 jaar alleen op een lustrumjaar en dus alleen doordeweeks."
+            }
+          ],
+          "name": "Nieuwjaarsdag, Tweede Paasdag, Hemelvaartsdag, Tweede Pinksterdag, Koningsdag, Bevrijdingsdag (alleen lustrumjaren), Eerste Kerstdag, Tweede Kerstdag"
+        }
+      ]
+    }
+  ],
+  "documentId": {
+    "value": "Cao Graanbe- en verwerkende bedrijven",
+    "schemeAgencyId": "Customer"
+  },
+  "issued": "2026-05-19T12:42:54.338Z",
+  "effectivePeriod": {
+    "validFrom": "2026-01-01",
+    "validTo": "2026-12-31"
+  },
+  "customer": {
+    "name": "Vobra Diervoeders Loosbroek",
+    "legalId": [
+      {
+        "value": "16086098",
+        "schemeAgencyId": "KvK"
+      }
+    ],
+    "personContacts": [
+      {
+        "name": {
+          "formattedName": "Nicole Dissel"
+        },
+        "communication": {
+          "email": [
+            {
+              "address": "n.dissel@vobra.nl"
+            }
+          ],
+          "phone": [
+            {
+              "formattedNumber": "0612739762"
+            }
+          ]
+        },
+        "positionTitle": "HR"
+      }
+    ]
+  },
+  "labourAgreements": {
+    "industryIdentifier": [
+      {
+        "value": "Diervoeders"
+      }
+    ],
+    "customLabourAgreement": false,
+    "collectiveLabourAgreement": {
+      "name": "Cao Graanbe- en verwerkende bedrijven",
+      "id": {
+        "value": "148"
+      },
+      "basedOn": "algemeen-verbindend",
+      "effectivePeriod": {
+        "validFrom": "2026-01-01",
+        "validTo": "2026-12-31"
+      }
+    }
+  },
+  "remuneration": [
+    {
+      "workDuration": {
+        "valuePerWeek": 40,
+        "amount": {
+          "value": 1,
+          "unitCode": "Hour"
+        },
+        "interval": {
+          "value": 1,
+          "unitCode": "Week"
+        }
+      },
+      "interval": {
+        "value": 1,
+        "unitCode": "Week"
+      },
+      "salaryScale": [
+        {
+          "careerLevel": {
+            "indicator": true
+          },
+          "currency": "EUR"
+        }
+      ],
+      "individualSalaryIncrease": [
+        {
+          "line": {
+            "interval": {
+              "value": 1,
+              "unitCode": "Year"
+            },
+            "conditions": [
+              {
+                "conditionType": "Text",
+                "description": "Ja"
+              }
+            ]
+          }
+        }
+      ],
+      "origin": {
+        "type": "Unknown"
+      }
+    }
+  ],
+  "positionProfile": [
+    {
+      "positionTitle": "Productiemedewerker A",
+      "positionId": {
+        "value": "1101"
+      },
+      "origin": {
+        "type": "Unknown"
+      }
+    }
+  ],
+  "allowance": [
+    {
+      "name": "Reiskostenvergoeding woon- werk verkeer OV",
+      "typeCode": "EA103",
+      "origin": {
+        "type": "Unknown"
+      },
+      "line": [
+        {
+          "amount": {
+            "value": 100,
+            "unitCode": "Percentage",
+            "baseAmount": {
+              "unitCode": "Fixed"
+            }
+          },
+          "interval": {
+            "value": 1,
+            "unitCode": "Kilometer"
+          },
+          "conditions": [
+            {
+              "conditionType": "Text",
+              "description": "Artikel 35 bepaalt dat daadwerkelijk gemaakte OV-kosten worden vergoed op basis van overgelegde bewijsstukken. Openbaar vervoer: op basis van laagste klasse tarief, tenzij anders afgesproken."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Reiskostenvergoeding werk-werk verkeer OV",
+      "typeCode": "EA103",
+      "origin": {
+        "type": "Unknown"
+      },
+      "line": [
+        {
+          "amount": {
+            "value": 100,
+            "unitCode": "Percentage",
+            "baseAmount": {
+              "unitCode": "Fixed"
+            }
+          },
+          "interval": {
+            "value": 1,
+            "unitCode": "Kilometer"
+          },
+          "conditions": [
+            {
+              "conditionType": "Text",
+              "description": "Artikel 35 bepaalt dat daadwerkelijk gemaakte OV-kosten worden vergoed op basis van overgelegde bewijsstukken. Openbaar vervoer: op basis van laagste klasse tarief, tenzij anders afgesproken."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Reisuren: vaste vergoeding",
+      "typeCode": "HT600",
+      "origin": {
+        "type": "Unknown"
+      },
+      "line": [
+        {
+          "amount": {
+            "value": 10,
+            "unitCode": "Euro",
+            "baseAmount": {
+              "unitCode": "Fixed"
+            }
+          },
+          "interval": {
+            "value": 1,
+            "unitCode": "hour"
+          },
+          "conditions": [
+            {
+              "conditionType": "Text",
+              "description": "de eerste 60 minuten per dag worden niet vergoed. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Maaltijdvergoeding",
+      "typeCode": "EA100",
+      "origin": {
+        "type": "Unknown"
+      },
+      "line": [
+        {
+          "amount": {
+            "value": 8.2,
+            "unitCode": "Euro",
+            "baseAmount": {
+              "unitCode": "Fixed"
+            },
+            "proportional": {
+              "partTimePercentage": false,
+              "employmentDuration": false
+            }
+          },
+          "interval": {
+            "value": 1,
+            "unitCode": "day"
+          },
+          "conditions": [
+            {
+              "conditionType": "Text",
+              "description": "via wkr regeling onbelast bij overwerk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Onregelmatigheids- toeslagen (waaronder feestdagen)",
+      "typeCode": "HT320",
+      "line": [
+        {
+          "amount": {
+            "unitCode": "Percentage"
+          },
+          "interval": {
+            "value": 1
+          },
+          "conditions": [
+            {
+              "conditionType": "Text",
+              "description": "De toeslag wordt uitgekeerd als percentage van het basisuurloon, dus:\nals percentage-opslag op je loon\nAvonduren: +30%\nNachturen: +50%\nZaterdag: +50%\nZondag: +100%\nFeestdagen: tot 150% van het uurloon"
+            }
+          ]
+        }
+      ],
+      "period": [
+        {
+          "timePeriod": {
+            "start": "18:00:00",
+            "end": "22:00:00"
+          },
+          "weekday": [
+            {
+              "value": "Monday"
+            },
+            {
+              "value": "Tuesday"
+            },
+            {
+              "value": "Wednesday"
+            },
+            {
+              "value": "Thursday"
+            },
+            {
+              "value": "Friday"
+            }
+          ]
+        }
+      ],
+      "origin": {
+        "type": "Unknown"
+      }
+    },
+    {
+      "name": "Onregelmatigheids- toeslagen (waaronder feestdagen)",
+      "typeCode": "HT320",
+      "line": [
+        {
+          "amount": {
+            "unitCode": "Percentage"
+          },
+          "interval": {
+            "value": 1
+          },
+          "conditions": [
+            {
+              "conditionType": "Text",
+              "description": "De toeslag wordt uitgekeerd als percentage van het basisuurloon, dus:\nals percentage-opslag op je loon\nAvonduren: +30%\nNachturen: +50%\nZaterdag: +50%\nZondag: +100%\nFeestdagen: tot 150% van het uurloon"
+            }
+          ]
+        }
+      ],
+      "period": [
+        {
+          "timePeriod": {
+            "start": "22:00:00",
+            "end": "06:00:00"
+          },
+          "weekday": [
+            {
+              "value": "Monday"
+            },
+            {
+              "value": "Tuesday"
+            },
+            {
+              "value": "Wednesday"
+            },
+            {
+              "value": "Thursday"
+            },
+            {
+              "value": "Friday"
+            },
+            {
+              "value": "Saturday"
+            }
+          ]
+        }
+      ],
+      "origin": {
+        "type": "Unknown"
+      }
+    },
+    {
+      "name": "Onregelmatigheids- toeslagen (waaronder feestdagen)",
+      "typeCode": "HT320",
+      "line": [
+        {
+          "amount": {
+            "unitCode": "Percentage"
+          },
+          "interval": {
+            "value": 1
+          },
+          "conditions": [
+            {
+              "conditionType": "Text",
+              "description": "De toeslag wordt uitgekeerd als percentage van het basisuurloon, dus:\nals percentage-opslag op je loon\nAvonduren: +30%\nNachturen: +50%\nZaterdag: +50%\nZondag: +100%\nFeestdagen: tot 150% van het uurloon"
+            }
+          ]
+        }
+      ],
+      "origin": {
+        "type": "Unknown"
+      }
+    },
+    {
+      "name": "Ploegentoeslagen",
+      "typeCode": "HT300",
+      "line": [
+        {
+          "amount": {
+            "unitCode": "Percentage"
+          },
+          "interval": {
+            "value": 1
+          },
+          "conditions": [
+            {
+              "conditionType": "Text",
+              "description": "Het exacte percentage is afhankelijk van:\n\nHet aantal ploegen (bijv. 2-, 3-, 5-ploegendienst)\nDe cao-afspraken binnen het bedrijf"
+            }
+          ]
+        }
+      ],
+      "origin": {
+        "type": "Unknown"
+      }
+    },
+    {
+      "name": "Overwerk",
+      "typeCode": "HT200",
+      "line": [
+        {
+          "amount": {
+            "unitCode": "Percentage"
+          },
+          "interval": {
+            "value": 1
+          },
+          "conditions": [
+            {
+              "conditionType": "Text",
+              "description": "ls je meer werkt dan de normale arbeidsduur:\n\nBij een fulltime dienstverband: meer dan 170 uur per 4 weken.\nOf: meer dan 8 uur op zaterdag/zondag.\nOf: meer dan afgesproken in het jaarmodel of overlegregeling arbeidstijden."
+            }
+          ]
+        }
+      ],
+      "origin": {
+        "type": "Unknown"
+      }
+    }
+  ],
+  "sickPay": [
+    {
+      "name": "Loondoorbetaling bij ziekte",
+      "origin": {
+        "type": "Unknown"
+      },
+      "line": [
+        {
+          "amount": {
+            "value": 100,
+            "unitCode": "Percentage",
+            "baseAmount": {
+              "unitCode": "percentageHourlyRate"
+            }
+          },
+          "interval": {
+            "value": 1,
+            "unitCode": "year"
+          },
+          "conditions": [
+            {
+              "conditionType": "Text",
+              "description": "Het eerste jaar geldt 100% doorbetaling bij ziekte. Voorwaarden gelden o.a. voor re-integratieverplichtingen en controlevoorschriften (artikel 38)."
+            }
+          ]
+        },
+        {
+          "amount": {
+            "value": 100,
+            "unitCode": "Percentage",
+            "baseAmount": {
+              "unitCode": "percentageHourlyRate"
+            }
+          },
+          "interval": {
+            "value": 1,
+            "unitCode": "year"
+          },
+          "conditions": [
+            {
+              "conditionType": "Text",
+              "description": "Het tweede jaar ziekte geldt 70% doorbetaling"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sustainableEmployability": [
+    {
+      "name": "Anders, namelijk: 80-80-100-regeling: 2 jaar voor pensioendatum mag een werknemer die ten minste 10 jaar in dienst is 80% gaan werken tegen 80% salaris en 100 % pensioenopbouw. Dit wordt per 2025 80-85-100 regeling",
+      "typeCode": "Other",
+      "origin": {
+        "type": "Unknown"
+      },
+      "line": [
+        {
+          "amount": {
+            "value": 0,
+            "unitCode": "Euro",
+            "baseAmount": {
+              "unitCode": "Fixed"
+            }
+          },
+          "interval": {
+            "value": 1,
+            "unitCode": "year"
+          },
+          "conditions": [
+            {
+              "conditionType": "Text",
+              "description": "Dit bedrag wordt NIET uitgekeerd als er geen of niet geheel gebruik van wordt gemaakt."
+            },
+            {
+              "conditionType": "Text",
+              "description": "10 jaar minimaal in dienst "
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "baseDefinition": [
+    {
+      "baseType": "Pension",
+      "remunerationIndicator": false,
+      "holidayAllowanceIndicator": false,
+      "paidLeaveDayIndicator": false,
+      "allAllowancesIndicator": false
+    }
+  ],
+  "__webform_data__": {
+    "appVersion": "2.1.0",
+    "note": "Generated with Wijzerbelonen UGB webformulier v2.1.0. Powered by SETU",
+    "localStorageDataVersion": 4,
+    "date": 1779194574352,
+    "activeSectionIndex": 15,
+    "activeSubSectionIndex": 0,
+    "answers": {
+      "functie-groepen": [
+        {
+          "titel": "Productiemedewerker A",
+          "id": "1101",
+          "salarisschalen": "Standaard salaristabel - undefined"
+        }
+      ],
+      "overige-regelingen": [],
+      "beloningen": [
+        {
+          "salarisschalen": [
+            {
+              "stappen": [
+                {}
+              ]
+            }
+          ],
+          "werkervaring-inschaling": "ja-sector",
+          "periodieke-verhogingen": "ja",
+          "periodieke-verhogingen-ja": true,
+          "naam": "standaard",
+          "normale-arbeidsduur": 40,
+          "beloning-vastgesteld": "per-week"
+        }
+      ],
+      "loondoorbetaling-bij-ziekte": [
+        {
+          "percentage": "100",
+          "percentage_bedrag": "percentageHourlyRate",
+          "percentage_per_tijdvak": "year",
+          "voorwaarden": "Het eerste jaar geldt 100% doorbetaling bij ziekte. Voorwaarden gelden o.a. voor re-integratieverplichtingen en controlevoorschriften (artikel 38)."
+        },
+        {
+          "percentage": "70",
+          "percentage_bedrag": "percentageHourlyRate",
+          "percentage_per_tijdvak": "year",
+          "voorwaarden": "Het tweede jaar ziekte geldt 70% doorbetaling"
+        }
+      ],
+      "cao-of-regeling": "cao-van-toepassing",
+      "cao-nummer": "148",
+      "cao-naam": "Cao Graanbe- en verwerkende bedrijven",
+      "cao-van-toepassing-omdat": "algemeen-verbindend",
+      "cao-van": 1767222000000,
+      "cao-tot": 1798671600000,
+      "individueel-keuzebudget": "nee",
+      "pensioenregeling": "ja",
+      "pensioen-franchise": "ja",
+      "adv-regeling": "nee",
+      "adv-regeling/toekenning": "tijd-uren",
+      "adv-regeling_ja_namelijk": "ATV regeling",
+      "adv-aanvullende-regeling": "nee",
+      "adv-regeling/toekenning/tijd-dagen/tijdvak": "month",
+      "adv-regeling/toekenning/tijd-uren/aantal": "2",
+      "adv-regeling/toekenning/tijd-uren/tijdvak": "day",
+      "vakantiedagen/type": "day",
+      "vakantiedagen/aantal": "25",
+      "vakantiedagen/tijdvak": "year",
+      "extra-vakantiedagen-specifiek/duur-dienstverband": true,
+      "extra-vakantiedagen-specifiek/duur-dienstverband/dagen": "1",
+      "extra-vakantiedagen-specifiek/duur-dienstverband/jaar": "10",
+      "extra-vakantiedagen-specifiek/dagen-leeftijd/dagen": "1",
+      "extra-vakantiedagen-specifiek/anders": true,
+      "extra-vakantiedagen-specifiek/anders/dagen": "1",
+      "extra-vakantiedagen-specifiek/anders/namelijk": "Per 1 januari 2025 wordt de regeling aangepast naar een 80-85-100 regeling, oftewel 80% werken tegen \n85% van het salaris en 100% pensioenopbouw. Voor de medewerker die aan deze regeling deelneemt, \nvervalt vanaf moment van deelname de extra opbouw van vakantie-uren volgens artikel 7.2 lid 3 sub a bij \nleeftijd vanaf 60 jaar",
+      "onregelmatigheids-toeslagen/enabled": true,
+      "onregelmatigheids-toeslagen": [
+        {
+          "amount-type": "percentage",
+          "amount-type/percentage/percentage": "30",
+          "amount-type/percentage/basis": "percentageHourlyRate",
+          "per": "hour",
+          "voorwaarden": "De toeslag wordt uitgekeerd als percentage van het basisuurloon, dus:\nals percentage-opslag op je loon\nAvonduren: +30%\nNachturen: +50%\nZaterdag: +50%\nZondag: +100%\nFeestdagen: tot 150% van het uurloon",
+          "toepassingsperiodes-type": "bepaald",
+          "toepassingsperiodes": [
+            {
+              "starttijd": "18:00",
+              "eindtijd": "22:00",
+              "weekdagen/Monday": true,
+              "weekdagen/Tuesday": true,
+              "weekdagen/Wednesday": true,
+              "weekdagen/Thursday": true,
+              "weekdagen/Friday": true
+            }
+          ],
+          "afbouwregeling": "nee",
+          "cumulatief": "nee"
+        },
+        {
+          "amount-type": "percentage",
+          "amount-type/percentage/percentage": "50",
+          "amount-type/percentage/basis": "percentageHourlyRate",
+          "per": "hour",
+          "voorwaarden": "De toeslag wordt uitgekeerd als percentage van het basisuurloon, dus:\nals percentage-opslag op je loon\nAvonduren: +30%\nNachturen: +50%\nZaterdag: +50%\nZondag: +100%\nFeestdagen: tot 150% van het uurloon",
+          "toepassingsperiodes-type": "bepaald",
+          "toepassingsperiodes": [
+            {
+              "starttijd": "22:00",
+              "eindtijd": "06:00",
+              "weekdagen/Monday": true,
+              "weekdagen/Tuesday": true,
+              "weekdagen/Wednesday": true,
+              "weekdagen/Thursday": true,
+              "weekdagen/Friday": true,
+              "weekdagen/Saturday": true
+            }
+          ],
+          "cumulatief": "nee",
+          "afbouwregeling": "nee"
+        },
+        {
+          "amount-type": "percentage",
+          "amount-type/percentage/percentage": "100",
+          "amount-type/percentage/basis": "percentageHourlyRate",
+          "per": "hour",
+          "voorwaarden": "De toeslag wordt uitgekeerd als percentage van het basisuurloon, dus:\nals percentage-opslag op je loon\nAvonduren: +30%\nNachturen: +50%\nZaterdag: +50%\nZondag: +100%\nFeestdagen: tot 150% van het uurloon",
+          "toepassingsperiodes-type": "bepaald",
+          "toepassingsperiodes": [
+            {
+              "starttijd": "",
+              "eindtijd": ""
+            }
+          ],
+          "cumulatief": "nee",
+          "afbouwregeling": "nee"
+        }
+      ],
+      "ploegentoeslagen/enabled": true,
+      "ploegentoeslagen": [
+        {
+          "amount-type": "percentage",
+          "cumulatief": "nee",
+          "amount-type/percentage/percentage": "15",
+          "amount-type/percentage/basis": "percentageHourlyRate",
+          "per": "hour",
+          "voorwaarden": "Het exacte percentage is afhankelijk van:\n\nHet aantal ploegen (bijv. 2-, 3-, 5-ploegendienst)\nDe cao-afspraken binnen het bedrijf",
+          "toepassingsperiodes-type": "altijd",
+          "afbouwregeling": "nee"
+        }
+      ],
+      "overwerktoeslag/enabled": true,
+      "overwerktoeslag": [
+        {
+          "amount-type": "percentage",
+          "amount-type/percentage/percentage": "125",
+          "amount-type/percentage/basis": "percentageHourlyRate",
+          "per": "hour",
+          "voorwaarden": "ls je meer werkt dan de normale arbeidsduur:\n\nBij een fulltime dienstverband: meer dan 170 uur per 4 weken.\nOf: meer dan 8 uur op zaterdag/zondag.\nOf: meer dan afgesproken in het jaarmodel of overlegregeling arbeidstijden.",
+          "cumulatief": "nee",
+          "toepassingsperiodes-type": "altijd",
+          "toepassingsperiodes": [
+            {}
+          ],
+          "afbouwregeling": "nee"
+        }
+      ],
+      "hoeveel-vakantiebijslag/percentage-van-periodeloon": true,
+      "hoeveel-vakantiebijslag/percentage-van-periodeloon/percentage": "8",
+      "welke-reiskostenvergoedingen-kent-jouw-onderneming/eigen-vervoer": true,
+      "reiskostenvergoeding-eigen-vervoer-type": "standaard-tarief",
+      "welke-reiskostenvergoedingen-kent-jouw-onderneming/ov": true,
+      "welke-reiskostenvergoedingen-kent-jouw-onderneming/zakelijke-kilometers": true,
+      "welke-reiskostenvergoedingen-kent-jouw-onderneming/zakelijke-kilometers-ov": true,
+      "reiskostenvergoeding-zakelijke-kilometers-type": "anders",
+      "reiskostenvergoeding-ov-type": "volledige-vergoeding",
+      "reiskostenvergoeding-ov-type/anders/namelijk": "Artikel 35 bepaalt dat daadwerkelijk gemaakte OV-kosten worden vergoed op basis van overgelegde bewijsstukken.",
+      "reiskostenvergoeding-ov-voorwaarden": "Artikel 35 bepaalt dat daadwerkelijk gemaakte OV-kosten worden vergoed op basis van overgelegde bewijsstukken. Openbaar vervoer: op basis van laagste klasse tarief, tenzij anders afgesproken.",
+      "reiskostenvergoeding-zakelijke-kilometers-ov-type": "volledige-vergoeding",
+      "reiskostenvergoeding-zakelijke-kilometers-ov-voorwaarden": "Artikel 35 bepaalt dat daadwerkelijk gemaakte OV-kosten worden vergoed op basis van overgelegde bewijsstukken. Openbaar vervoer: op basis van laagste klasse tarief, tenzij anders afgesproken.",
+      "reiskostenvergoeding-zakelijke-kilometers-type/anders/namelijk": "Eigen auto: afhankelijk van het aantal kilometers per jaar:\nt/m 5.000 km: €0,37/km\n5.001 t/m 10.000 km: €0,33/km\n10.000 km: €0,30/km",
+      "reiskostenvergoeding-zakelijke-kilometers-voorwaarden": "Bij gebruik van eigen auto moet de werkgever een verzekering afsluiten voor zakelijk gebruik",
+      "reiskostenvergoeding-eigen-vervoer-voorwaarden": "De afstand wordt berekend via de snelste route volgens de ANWB-routeplanner.",
+      "vergoeding-reistijd": "vaste-vergoeding",
+      "vergoeding-reistijd/vaste-vergoeding/value": "10",
+      "vergoeding-reistijd/vaste-vergoeding/per": "hour",
+      "vergoeding-reistijd_voorwaarden": "de eerste 60 minuten per dag worden niet vergoed. ",
+      "vergoeding-stand-by-piket-consignatie-bereikbaarheidsdiensten": "nee",
+      "vergoeding-zorgverzekering": "nee",
+      "thuiswerkvergoeding": "nee",
+      "mobiliteitsregeling": "nee",
+      "kostenvergoedingen/maaltijdvergoeding": true,
+      "kostenvergoedingen/maaltijdvergoeding/per-tijdvak/bedrag": "8.20",
+      "kostenvergoedingen/maaltijdvergoeding/tijdvak": "day",
+      "kostenvergoedingen/maaltijdvergoeding/voorwaarden": "via wkr regeling onbelast bij overwerk",
+      "kostenvergoedingen/maaltijdvergoeding/naar-rato": "nee",
+      "eenmalige-uitkeringen-bekend": "nee",
+      "eenmalige-uitkeringen-voorwaarden/anders": true,
+      "eenmalige-uitkeringen-voorwaarden_anders_namelijk": "structurele loonsverhogingen volgens cao",
+      "eenmalige-uitkering-hoe-toegekend": "anders",
+      "eenmalige-uitkering-anders": "volgens cao",
+      "eenmalige-uitkering-min-max": "nee",
+      "vaste-uitkering-van-toepassing": "nee",
+      "jubileumuitkering-van-toepassing": "nee",
+      "variabele-uitkering-van-toepassing": "nee",
+      "wachtdagen": "nee",
+      "bijzonder-verlof": "ja",
+      "bijzonder-verlof_ja_namelijk": "BIJZONDER VERLOF – OVERZICHT\n\nEigen huwelijk: 1 tot 2 dagen betaald verlof\nHuwelijk van kind, broer, zus (1e/2e graad): 1 dag betaald verlof\nOverlijden van familielid: 1 tot 4 dagen betaald verlof, afhankelijk van verwantschap\nVerhuizing van eigen huishouden: 1 dag betaald verlof\nAmbtsjubileum (bijv. 25 of 40 jaar dienstverband): 1 dag betaald verlof\nExamen of studiegerelateerd verlof: in overleg, soms betaald\nDokters- of ziekenhuisbezoek: kort verzuimverlof, betaald indien niet buiten werktijd mogelijk\nVakbondswerkzaamheden: in overleg, soms betaald verlof",
+      "tijd-voor-tijd": "nee",
+      "wazo-aanvulling": "nee",
+      "verplichte-aanwending-verlof": "nee",
+      "aantal-feestdagen": "8",
+      "welke-feestdagen": "Nieuwjaarsdag\nTweede Paasdag\nHemelvaartsdag\nTweede Pinksterdag\nKoningsdag\nBevrijdingsdag (alleen lustrumjaren)\nEerste Kerstdag\nTweede Kerstdag",
+      "voorwaarden-feestdagen": "Goede Vrijdag is geen verplichte vrije dag, tenzij dit bedrijfsspecifiek is geregeld.\nWerken op een feestdag levert een toeslag op van 150% van het uurloon.\nDe cao bepaalt dat feestdagen die op een doordeweekse dag vallen, in principe vrije dagen zijn met doorbetaling van het loon.",
+      "feestdagen-niet-elk-jaar": "ja",
+      "feestdagen-niet-elk-jaar_voorwaarden": "Bevrijdingsdag eenmaal per 5 jaar alleen op een lustrumjaar en dus alleen doordeweeks.",
+      "persoonlijke-feestdagen": "nee",
+      "waarde-verlofdag": "nee",
+      "werkgeverspremie-percentage": "20.27",
+      "pensioen-franchise/ja/namelijk": "18475,-",
+      "duurzame-inzetbaarheid-regelingen/anders/budget": "nee-gemiddeld",
+      "duurzame-inzetbaarheid-regelingen/anders/uitgekeerd": "nee",
+      "duurzame-inzetbaarheid-regelingen/geen": true,
+      "vitaliteit-gezondheid-regelingen/anders": true,
+      "vitaliteit-gezondheid-regelingen/anders/namelijk": "80-80-100-regeling: 2 jaar voor pensioendatum mag een werknemer die ten minste 10 jaar in dienst is 80% gaan werken tegen 80% salaris en 100 % pensioenopbouw. Dit wordt per 2025 80-85-100 regeling",
+      "vitaliteit-gezondheid-regelingen/anders/budget": "nee-gemiddeld",
+      "vitaliteit-gezondheid-regelingen/anders/naar-rato": "nee",
+      "vitaliteit-gezondheid-regelingen/anders/uitgekeerd": "nee",
+      "vitaliteit-gezondheid-regelingen/anders/voorwaarden": "ja",
+      "vitaliteit-gezondheid-regelingen/anders/voorwaarden/ja/namelijk": "10 jaar minimaal in dienst ",
+      "vitaliteit-gezondheid-regelingen/anders/gemiddeld/vast-bedrag/bedrag": "0",
+      "vitaliteit-gezondheid-regelingen/anders/gemiddeld/vast-bedrag/tijdvak": "year",
+      "verplichte-scholing": "nee",
+      "duurzame-samenleving-budget": "nee-gemiddeld",
+      "aanvullende-sociale-zekerheidsregelingen/paww": true,
+      "aanvullende-sociale-zekerheidsregelingen/paww/omschrijving": "De cao verwijst naar de Participatiewet aanvullende werkloosheidsuitkering (PAWW). Dit betreft een sectorafspraak die aanvullend geldt.",
+      "aanvullende-sociale-zekerheidsregelingen/rvu-regeling": true,
+      "aanvullende-sociale-zekerheidsregelingen/rvu-regeling/omschrijving": "Artikel 45 regelt een generatiepact: oudere werknemers kunnen minder gaan werken met gedeeltelijke inkomens- en pensioencompensatie.",
+      "aanvullende-sociale-zekerheidsregelingen/rvu-regeling/bedrag": "0",
+      "aanvullende-sociale-zekerheidsregelingen/paww/bedrag": "0",
+      "overige-regelingen-ja-nee": "nee",
+      "id": "Cao Graanbe- en verwerkende bedrijven",
+      "toepassingsperiode-van": 1767222000000,
+      "toepassingsperiode-tot": 1798671600000,
+      "invuller-naam": "-",
+      "invuller-email": "-",
+      "invuller-telefoon": "-",
+      "invuller-functie": "-",
+      "opdrachtgever-kvk-type": "KvK",
+      "reiskostenvergoeding-eigen-vervoer": [
+        {}
+      ],
+      "reiskostenvergoeding-zakelijke-kilometers": [
+        {}
+      ],
+      "contactpersonen": [
+        {
+          "naam": "Nicole Dissel",
+          "email": "n.dissel@vobra.nl",
+          "telefoon": "0612739762",
+          "functie": "HR"
+        }
+      ],
+      "opdrachtgever-naam": "Vobra Diervoeders Loosbroek",
+      "opdrachtgever-kvk": "16086098",
+      "sector": "Diervoeders",
+      "ondertekening-akkoord": true
+    }
+  }
+}

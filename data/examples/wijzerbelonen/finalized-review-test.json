@@ -1,0 +1,1988 @@
+{
+  "__webform_data__": {
+    "appVersion": "2.1.0",
+    "note": "Migrated with lokaal Wijzer Belonen conversietool naar webformulier v2.1.0. Powered by SETU",
+    "localStorageDataVersion": 4,
+    "date": 1779460168966,
+    "activeSectionIndex": 0,
+    "activeSubSectionIndex": 0,
+    "answers": {
+      "functie-groepen": [
+        {
+          "titel": "Medewerker huishoudelijke dienst",
+          "id": "SF.01",
+          "salarisschalen": "Standaard salaristabel - Medewerker Huishoudelijke dienst"
+        },
+        {
+          "titel": "Assistent dierverzorger I",
+          "salarisschalen": "Standaard salaristabel - Assistent dierverzorger I",
+          "id": "DH.01.I"
+        },
+        {
+          "titel": "Assistent dierverzorger II",
+          "salarisschalen": "Standaard salaristabel - Assistent dierverzorger II",
+          "id": "DH.01.II"
+        },
+        {
+          "titel": "Dierverzorger I",
+          "salarisschalen": "Standaard salaristabel - Dierverzorger I",
+          "id": "DH.02.I"
+        },
+        {
+          "titel": "Dierverzorger II",
+          "salarisschalen": "Standaard salaristabel - Dierverzorger II",
+          "id": "DH.02.II"
+        }
+      ],
+      "overige-regelingen": [],
+      "beloningen": [
+        {
+          "naam": "Standaard salaristabel",
+          "salarisschalen": [
+            {
+              "stappen": [],
+              "naam": "Medewerker Huishoudelijke dienst"
+            },
+            {
+              "stappen": [
+                {}
+              ],
+              "naam": "Assistent dierverzorger I"
+            },
+            {
+              "stappen": [
+                {}
+              ],
+              "naam": "Assistent dierverzorger II"
+            },
+            {
+              "stappen": [
+                {}
+              ],
+              "naam": "Dierverzorger I"
+            },
+            {
+              "stappen": [
+                {}
+              ],
+              "naam": "Dierverzorger II"
+            }
+          ],
+          "normale-arbeidsduur": 38,
+          "beloning-vastgesteld": "per-week",
+          "uurlonen-vastgelegd": "nee",
+          "werkervaring-inschaling": "nee",
+          "periodieke-verhogingen": "ja",
+          "periodieke-verhogingen-ja": true,
+          "periodieke-verhogingen-ja/wanneer": "vast-moment",
+          "periodieke-verhogingen-ja/wanneer/vast-moment/namelijk": 1767222000000,
+          "periodieke-verhogingen-ja/berekening": "vast-percentage",
+          "periodieke-verhogingen-andere-verhogingen/namelijk": "Volgens de CAO een periodiek per functiejaar. ",
+          "periodieke-verhogingen-andere-verhogingen/wanneer": "vast-moment",
+          "periodieke-verhogingen-ja/namelijk": "volgens de CAO ",
+          "periodieke-verhogingen-andere-verhogingen/wanneer/vast-moment/namelijk": 1767222000000,
+          "periodieke-verhogingen-andere-verhogingen/berekening": "vast-percentage",
+          "periodieke-verhogingen-ja/berekening/vast-percentage/namelijk": "0",
+          "initiele-eenmalige-verhogingen": "nee"
+        }
+      ],
+      "loondoorbetaling-bij-ziekte": [
+        {
+          "percentage": "100",
+          "percentage_bedrag": "HourlyRate",
+          "percentage_per_tijdvak": "Hour",
+          "voorwaarden": "dit is voor de 1ste 6 maanden. na 6 maanden wijzigt het naar 90% na 12 maanden wijzigt het naar 75% of 85% afhankeijk van hoe de medewerker meewerkt met de reintegratie. "
+        }
+      ],
+      "opdrachtgever-naam": "Test opdrachtgever",
+      "opdrachtgever-kvk": "12345678",
+      "opdrachtgever-kvk-type": "KvK",
+      "sector": "Dierhouderrij",
+      "invuller-naam": " ",
+      "invuller-email": " ",
+      "invuller-telefoon": " ",
+      "invuller-functie": "Eigenaar",
+      "cao-of-regeling": "cao-van-toepassing",
+      "cao-naam": "Dierhouderrij",
+      "cao-nummer": "1945",
+      "cao-van-toepassing-omdat": "algemeen-verbindend",
+      "cao-van": 1724709600000,
+      "cao-tot": 1767135600000,
+      "id": " ",
+      "toepassingsperiode-van": 1724709600000,
+      "onregelmatigheids-toeslagen/enabled": true,
+      "onregelmatigheids-toeslagen": [
+        {
+          "amount-type": "percentage",
+          "amount-type/percentage/percentage": "100",
+          "amount-type/percentage/basis": "HourlyRate",
+          "per": "Hour",
+          "cumulatief": "nee",
+          "toepassingsperiodes-type": "altijd",
+          "toepassingsperiodes": [
+            {}
+          ],
+          "afbouwregeling": "nee"
+        }
+      ],
+      "overwerktoeslag/enabled": true,
+      "overwerktoeslag": [
+        {
+          "amount-type": "percentage",
+          "amount-type/percentage/percentage": "35",
+          "amount-type/percentage/basis": "HourlyRate",
+          "voorwaarden": "uitsluitend van toepassing op voltijdswerknemers.",
+          "cumulatief": "nee",
+          "toepassingsperiodes-type": "altijd",
+          "afbouwregeling": "nee",
+          "per": "Hour"
+        }
+      ],
+      "hoeveel-vakantiebijslag/percentage-van-periodeloon": true,
+      "hoeveel-vakantiebijslag/percentage-van-periodeloon/percentage": "8.25",
+      "welke-reiskostenvergoedingen-kent-jouw-onderneming/eigen-vervoer": true,
+      "reiskostenvergoeding-eigen-vervoer-type": "standaard-tarief",
+      "reiskostenvergoeding-eigen-vervoer-voorwaarden": "wordt per dienst uitbetaald. ",
+      "vergoeding-reistijd": "nee",
+      "vergoeding-stand-by-piket-consignatie-bereikbaarheidsdiensten": "nee",
+      "vergoeding-zorgverzekering": "nee",
+      "thuiswerkvergoeding": "nee",
+      "mobiliteitsregeling": "nee",
+      "kostenvergoedingen/geen": true,
+      "eenmalige-uitkeringen-bekend": "nee",
+      "vaste-uitkering-van-toepassing": "nee",
+      "jubileumuitkering-van-toepassing": "nee",
+      "variabele-uitkering-van-toepassing": "nee",
+      "wachtdagen": "nee",
+      "adv-regeling": "nee",
+      "vakantiedagen/type": "Day",
+      "vakantiedagen/aantal": "25",
+      "vakantiedagen/tijdvak": "Year",
+      "extra-vakantiedagen-specifiek/duur-dienstverband": true,
+      "extra-vakantiedagen-specifiek/duur-dienstverband/dagen": "1",
+      "extra-vakantiedagen-specifiek/duur-dienstverband/jaar": "10",
+      "bijzonder-verlof": [
+        {
+          "hoeveel": 1,
+          "wat": "Day",
+          "voorwaarden": "op grond van wet"
+        }
+      ],
+      "bijzonder-verlof_ja_namelijk": "op grond van wet",
+      "tijd-voor-tijd": "nee",
+      "wazo-aanvulling": "nee",
+      "verplichte-aanwending-verlof": "nee",
+      "welke-feestdagen": "Nieuwjaarsdag\nTweede Paasdag\nKoningsdag\nBevrijdingsdag (5 mei) in lustrumjaar\nHemelvaartsdag\nTweede Pinksterdag\nEerste Kerstdag (25 december)\nTweede Kerstdag (26 december)\n",
+      "feestdagen-niet-elk-jaar": "ja",
+      "aantal-feestdagen": "7",
+      "persoonlijke-feestdagen": "nee",
+      "feestdagen-niet-elk-jaar_voorwaarden": "Bevrijdingsdag (5 mei) in lustrumjaar dus 1x per 5 jaar. ",
+      "waarde-verlofdag": "nee",
+      "individueel-keuzebudget": "nee",
+      "pensioenregeling": "ja",
+      "werkgeverspremie-percentage": "19.09",
+      "pensioen-franchise": "nee",
+      "duurzame-inzetbaarheid-regelingen/opleidingen/budget": "nee-gemiddeld",
+      "vitaliteit-gezondheid-regelingen/geen": true,
+      "duurzame-inzetbaarheid-regelingen/geen": true,
+      "verplichte-scholing": "nee",
+      "verplichte-scholing-tijd-type": "hour",
+      "duurzame-samenleving-budget": "nee-gemiddeld",
+      "aanvullende-sociale-zekerheidsregelingen/geen": true,
+      "overige-regelingen-ja-nee": "nee",
+      "toepassingsperiode-tot": 1767135600000,
+      "contactpersonen": [
+        {
+          "naam": " ",
+          "email": " ",
+          "telefoon": " ",
+          "functie": "Eigenaar"
+        }
+      ],
+      "vakantiebijslag/ja-nee": "ja",
+      "vakantiebijslag/amount-type": "percentage",
+      "vakantiebijslag/percentage/percentage": "8.25",
+      "vakantiebijslag/percentage/basis": "YearlyRate",
+      "vakantiebijslag/percentage/per": "Year",
+      "reiskostenvergoeding-eigen-vervoer": [
+        {
+          "type": "standaard-tarief",
+          "/voorwaarden": "wordt per dienst uitbetaald. "
+        }
+      ],
+      "extra-vakantiedagen/duur-dienstverband": [
+        {
+          "dagen": "1",
+          "jaar": "10"
+        }
+      ],
+      "bijzonder-verlof-aanwezig": "ja",
+      "pensioenregeling/van-toepassing": "ja",
+      "pensioenregeling/werkgeverspremie/percentage": "19.09",
+      "pensioenregeling/pensioenfonds/naam": "Pensioenregeling",
+      "pensioenregeling/franchise/van-toepassing": "nee",
+      "aanvullende-sociale-zekerheidsregelingen/paww": "nee",
+      "aanvullende-sociale-zekerheidsregelingen/pazw": "nee",
+      "aanvullende-sociale-zekerheidsregelingen/rvu-regeling": "nee",
+      "aanvullende-sociale-zekerheidsregelingen/wga-hiaat": "nee",
+      "aanvullende-sociale-zekerheidsregelingen/ongevallenverzekering": "nee",
+      "andere-sociale-regelingen/ja-nee": "nee",
+      "ondertekening-akkoord": false
+    },
+    "migration": {
+      "sourceAppVersion": "1.0.15",
+      "sourceLocalStorageDataVersion": 2,
+      "supportedAppVersion": "2.1.0",
+      "supportedLocalStorageDataVersion": 4,
+      "targetAppVersion": "2.1.0",
+      "targetLocalStorageDataVersion": 4,
+      "migratedAt": "2026-05-22T14:29:28.965Z",
+      "sourceUrl": "https://standaard-uitvraag.wijzerbelonen.nl/",
+      "report": {
+        "sourceAppVersion": "1.0.15",
+        "sourceLocalStorageDataVersion": 2,
+        "supportedAppVersion": "2.1.0",
+        "supportedLocalStorageDataVersion": 4,
+        "targetAppVersion": "2.1.0",
+        "targetLocalStorageDataVersion": 4,
+        "targetSourceUrl": "https://standaard-uitvraag.wijzerbelonen.nl/",
+        "mappings": [
+          "Contactpersoon gemigreerd van losse invuller-velden naar contactpersonen[0].",
+          "Vakantiebijslag gemigreerd naar de nieuwe vakantiebijslag/* vraagstructuur.",
+          "Reiskosten eigen vervoer gemigreerd naar de nieuwe variatie-array.",
+          "Extra vakantiedagen op basis van dienstverband gemigreerd naar extra-vakantiedagen/duur-dienstverband.",
+          "Pensioenpremie gemigreerd naar pensioenregeling/werkgeverspremie/percentage."
+        ],
+        "needsReview": [
+          "Bijzonder verlof: oude export bevat alleen vrije tekst. De tekst is overgenomen in de nieuwe voorwaarden, maar de nieuwe versie vraagt ook hoeveelheid en eenheid."
+        ],
+        "migratedKeys": 91,
+        "legacyKeysPreserved": 11,
+        "changes": [
+          {
+            "section": "Ondertekening",
+            "status": "overgenomen",
+            "label": "Contactpersoon",
+            "oldPath": "invuller-*",
+            "newPath": "contactpersonen[0]",
+            "oldValue": {
+              "naam": " ",
+              "email": " ",
+              "telefoon": " ",
+              "functie": "Eigenaar"
+            },
+            "newValue": {
+              "naam": " ",
+              "email": " ",
+              "telefoon": " ",
+              "functie": "Eigenaar"
+            },
+            "description": "Losse invullervelden zijn samengevoegd tot de nieuwe contactpersonen-array."
+          },
+          {
+            "section": "Vakantiebijslag",
+            "status": "getransformeerd",
+            "label": "Percentage vakantiebijslag",
+            "oldPath": "hoeveel-vakantiebijslag/percentage-van-periodeloon/percentage",
+            "newPath": "vakantiebijslag/percentage/percentage",
+            "oldValue": "8.25",
+            "newValue": "8.25",
+            "description": "Oude vakantiebijslag-vraag is omgezet naar de nieuwe generieke bedragstructuur."
+          },
+          {
+            "section": "Vergoedingen",
+            "status": "getransformeerd",
+            "label": "Reiskosten eigen vervoer",
+            "oldPath": "reiskostenvergoeding-eigen-vervoer-*",
+            "newPath": "reiskostenvergoeding-eigen-vervoer[0]",
+            "oldValue": {
+              "type": "standaard-tarief",
+              "voorwaarden": "wordt per dienst uitbetaald. "
+            },
+            "newValue": {
+              "type": "standaard-tarief",
+              "/voorwaarden": "wordt per dienst uitbetaald. "
+            },
+            "description": "Losse reiskostenvelden zijn in de nieuwe variatie-array geplaatst."
+          },
+          {
+            "section": "Verlof",
+            "status": "getransformeerd",
+            "label": "Extra vakantiedagen dienstverband",
+            "oldPath": "extra-vakantiedagen-specifiek/duur-dienstverband/*",
+            "newPath": "extra-vakantiedagen/duur-dienstverband[0]",
+            "oldValue": {
+              "dagen": "1",
+              "jaar": "10"
+            },
+            "newValue": {
+              "dagen": "1",
+              "jaar": "10"
+            },
+            "description": "De oude losse waarden zijn omgezet naar de nieuwe regels-array."
+          },
+          {
+            "section": "Verlof",
+            "status": "aanvullen",
+            "label": "Bijzonder verlof",
+            "oldPath": "bijzonder-verlof_ja_namelijk",
+            "newPath": "bijzonder-verlof[0]",
+            "oldValue": "op grond van wet",
+            "newValue": {
+              "hoeveel": "",
+              "wat": "Day",
+              "voorwaarden": "op grond van wet"
+            },
+            "description": "De oude vrije tekst is behouden. Vul hoeveelheid en eenheid aan om de nieuwe gestructureerde vraag volledig te maken."
+          },
+          {
+            "section": "Pensioen",
+            "status": "overgenomen",
+            "label": "Werkgeverspremie pensioen",
+            "oldPath": "werkgeverspremie-percentage",
+            "newPath": "pensioenregeling/werkgeverspremie/percentage",
+            "oldValue": "19.09",
+            "newValue": "19.09",
+            "description": "Percentage werkgeverspremie is overgenomen naar de nieuwe pensioenvraag."
+          }
+        ],
+        "valueAudit": [
+          {
+            "id": "audit-0",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "functie-groepen[0].titel",
+            "oldValue": "Medewerker huishoudelijke dienst",
+            "newPath": "functie-groepen[0].titel",
+            "newValue": "Medewerker huishoudelijke dienst",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-1",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "functie-groepen[0].id",
+            "oldValue": "SF.01",
+            "newPath": "functie-groepen[0].id",
+            "newValue": "SF.01",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-2",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "functie-groepen[0].salarisschalen",
+            "oldValue": "Standaard salaristabel - Medewerker Huishoudelijke dienst",
+            "newPath": "functie-groepen[0].salarisschalen",
+            "newValue": "Standaard salaristabel - Medewerker Huishoudelijke dienst",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-3",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "functie-groepen[1].titel",
+            "oldValue": "Assistent dierverzorger I",
+            "newPath": "functie-groepen[1].titel",
+            "newValue": "Assistent dierverzorger I",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-4",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "functie-groepen[1].salarisschalen",
+            "oldValue": "Standaard salaristabel - Assistent dierverzorger I",
+            "newPath": "functie-groepen[1].salarisschalen",
+            "newValue": "Standaard salaristabel - Assistent dierverzorger I",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-5",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "functie-groepen[1].id",
+            "oldValue": "DH.01.I",
+            "newPath": "functie-groepen[1].id",
+            "newValue": "DH.01.I",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-6",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "functie-groepen[2].titel",
+            "oldValue": "Assistent dierverzorger II",
+            "newPath": "functie-groepen[2].titel",
+            "newValue": "Assistent dierverzorger II",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-7",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "functie-groepen[2].salarisschalen",
+            "oldValue": "Standaard salaristabel - Assistent dierverzorger II",
+            "newPath": "functie-groepen[2].salarisschalen",
+            "newValue": "Standaard salaristabel - Assistent dierverzorger II",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-8",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "functie-groepen[2].id",
+            "oldValue": "DH.01.II",
+            "newPath": "functie-groepen[2].id",
+            "newValue": "DH.01.II",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-9",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "functie-groepen[3].titel",
+            "oldValue": "Dierverzorger I",
+            "newPath": "functie-groepen[3].titel",
+            "newValue": "Dierverzorger I",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-10",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "functie-groepen[3].salarisschalen",
+            "oldValue": "Standaard salaristabel - Dierverzorger I",
+            "newPath": "functie-groepen[3].salarisschalen",
+            "newValue": "Standaard salaristabel - Dierverzorger I",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-11",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "functie-groepen[3].id",
+            "oldValue": "DH.02.I",
+            "newPath": "functie-groepen[3].id",
+            "newValue": "DH.02.I",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-12",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "functie-groepen[4].titel",
+            "oldValue": "Dierverzorger II",
+            "newPath": "functie-groepen[4].titel",
+            "newValue": "Dierverzorger II",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-13",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "functie-groepen[4].salarisschalen",
+            "oldValue": "Standaard salaristabel - Dierverzorger II",
+            "newPath": "functie-groepen[4].salarisschalen",
+            "newValue": "Standaard salaristabel - Dierverzorger II",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-14",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "functie-groepen[4].id",
+            "oldValue": "DH.02.II",
+            "newPath": "functie-groepen[4].id",
+            "newValue": "DH.02.II",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-15",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].naam",
+            "oldValue": "Standaard salaristabel",
+            "newPath": "beloningen[0].naam",
+            "newValue": "Standaard salaristabel",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-16",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].salarisschalen[0].naam",
+            "oldValue": "Medewerker Huishoudelijke dienst",
+            "newPath": "beloningen[0].salarisschalen[0].naam",
+            "newValue": "Medewerker Huishoudelijke dienst",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-17",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].salarisschalen[1].naam",
+            "oldValue": "Assistent dierverzorger I",
+            "newPath": "beloningen[0].salarisschalen[1].naam",
+            "newValue": "Assistent dierverzorger I",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-18",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].salarisschalen[2].naam",
+            "oldValue": "Assistent dierverzorger II",
+            "newPath": "beloningen[0].salarisschalen[2].naam",
+            "newValue": "Assistent dierverzorger II",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-19",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].salarisschalen[3].naam",
+            "oldValue": "Dierverzorger I",
+            "newPath": "beloningen[0].salarisschalen[3].naam",
+            "newValue": "Dierverzorger I",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-20",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].salarisschalen[4].naam",
+            "oldValue": "Dierverzorger II",
+            "newPath": "beloningen[0].salarisschalen[4].naam",
+            "newValue": "Dierverzorger II",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-21",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].normale-arbeidsduur",
+            "oldValue": 38,
+            "newPath": "beloningen[0].normale-arbeidsduur",
+            "newValue": 38,
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-22",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].beloning-vastgesteld",
+            "oldValue": "per-week",
+            "newPath": "beloningen[0].beloning-vastgesteld",
+            "newValue": "per-week",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-23",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].uurlonen-vastgelegd",
+            "oldValue": "nee",
+            "newPath": "beloningen[0].uurlonen-vastgelegd",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-24",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].werkervaring-inschaling",
+            "oldValue": "nee",
+            "newPath": "beloningen[0].werkervaring-inschaling",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-25",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].periodieke-verhogingen",
+            "oldValue": "ja",
+            "newPath": "beloningen[0].periodieke-verhogingen",
+            "newValue": "ja",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-26",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].periodieke-verhogingen-ja",
+            "oldValue": true,
+            "newPath": "beloningen[0].periodieke-verhogingen-ja",
+            "newValue": true,
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-27",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].periodieke-verhogingen-ja/wanneer",
+            "oldValue": "vast-moment",
+            "newPath": "beloningen[0].periodieke-verhogingen-ja/wanneer",
+            "newValue": "vast-moment",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-28",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].periodieke-verhogingen-ja/wanneer/vast-moment/namelijk",
+            "oldValue": 1767222000000,
+            "newPath": "beloningen[0].periodieke-verhogingen-ja/wanneer/vast-moment/namelijk",
+            "newValue": 1767222000000,
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-29",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].periodieke-verhogingen-ja/berekening",
+            "oldValue": "vast-percentage",
+            "newPath": "beloningen[0].periodieke-verhogingen-ja/berekening",
+            "newValue": "vast-percentage",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-30",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].periodieke-verhogingen-andere-verhogingen/namelijk",
+            "oldValue": "Volgens de CAO een periodiek per functiejaar. ",
+            "newPath": "beloningen[0].periodieke-verhogingen-andere-verhogingen/namelijk",
+            "newValue": "Volgens de CAO een periodiek per functiejaar. ",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-31",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].periodieke-verhogingen-andere-verhogingen/wanneer",
+            "oldValue": "vast-moment",
+            "newPath": "beloningen[0].periodieke-verhogingen-andere-verhogingen/wanneer",
+            "newValue": "vast-moment",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-32",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].periodieke-verhogingen-ja/namelijk",
+            "oldValue": "volgens de CAO ",
+            "newPath": "beloningen[0].periodieke-verhogingen-ja/namelijk",
+            "newValue": "volgens de CAO ",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-33",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].periodieke-verhogingen-andere-verhogingen/wanneer/vast-moment/namelijk",
+            "oldValue": 1767222000000,
+            "newPath": "beloningen[0].periodieke-verhogingen-andere-verhogingen/wanneer/vast-moment/namelijk",
+            "newValue": 1767222000000,
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-34",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].periodieke-verhogingen-andere-verhogingen/berekening",
+            "oldValue": "vast-percentage",
+            "newPath": "beloningen[0].periodieke-verhogingen-andere-verhogingen/berekening",
+            "newValue": "vast-percentage",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-35",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].periodieke-verhogingen-ja/berekening/vast-percentage/namelijk",
+            "oldValue": "0",
+            "newPath": "beloningen[0].periodieke-verhogingen-ja/berekening/vast-percentage/namelijk",
+            "newValue": "0",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-36",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "beloningen[0].initiele-eenmalige-verhogingen",
+            "oldValue": "nee",
+            "newPath": "beloningen[0].initiele-eenmalige-verhogingen",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-37",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "loondoorbetaling-bij-ziekte[0].percentage",
+            "oldValue": "100",
+            "newPath": "loondoorbetaling-bij-ziekte[0].percentage",
+            "newValue": "100",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-38",
+            "status": "getransformeerd",
+            "statusLabel": "waarde genormaliseerd",
+            "oldPath": "loondoorbetaling-bij-ziekte[0].percentage_bedrag",
+            "oldValue": "percentageHourlyRate",
+            "newPath": "loondoorbetaling-bij-ziekte[0].percentage_bedrag",
+            "newValue": "HourlyRate",
+            "message": "De waarde staat op hetzelfde antwoordpad, maar is genormaliseerd naar de schrijfwijze van de nieuwe standaard."
+          },
+          {
+            "id": "audit-39",
+            "status": "getransformeerd",
+            "statusLabel": "waarde genormaliseerd",
+            "oldPath": "loondoorbetaling-bij-ziekte[0].percentage_per_tijdvak",
+            "oldValue": "hour",
+            "newPath": "loondoorbetaling-bij-ziekte[0].percentage_per_tijdvak",
+            "newValue": "Hour",
+            "message": "De waarde staat op hetzelfde antwoordpad, maar is genormaliseerd naar de schrijfwijze van de nieuwe standaard."
+          },
+          {
+            "id": "audit-40",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "loondoorbetaling-bij-ziekte[0].voorwaarden",
+            "oldValue": "dit is voor de 1ste 6 maanden. na 6 maanden wijzigt het naar 90% na 12 maanden wijzigt het naar 75% of 85% afhankeijk van hoe de medewerker meewerkt met de reintegratie. ",
+            "newPath": "loondoorbetaling-bij-ziekte[0].voorwaarden",
+            "newValue": "dit is voor de 1ste 6 maanden. na 6 maanden wijzigt het naar 90% na 12 maanden wijzigt het naar 75% of 85% afhankeijk van hoe de medewerker meewerkt met de reintegratie. ",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-41",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "opdrachtgever-kvk-type",
+            "oldValue": "KvK",
+            "newPath": "opdrachtgever-kvk-type",
+            "newValue": "KvK",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-42",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "sector",
+            "oldValue": "Dierhouderrij",
+            "newPath": "sector",
+            "newValue": "Dierhouderrij",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-43",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "invuller-functie",
+            "oldValue": "Eigenaar",
+            "newPath": "invuller-functie",
+            "newValue": "Eigenaar",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-44",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "cao-of-regeling",
+            "oldValue": "cao-van-toepassing",
+            "newPath": "cao-of-regeling",
+            "newValue": "cao-van-toepassing",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-45",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "cao-naam",
+            "oldValue": "Dierhouderrij",
+            "newPath": "cao-naam",
+            "newValue": "Dierhouderrij",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-46",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "cao-nummer",
+            "oldValue": "1945",
+            "newPath": "cao-nummer",
+            "newValue": "1945",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-47",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "cao-van-toepassing-omdat",
+            "oldValue": "algemeen-verbindend",
+            "newPath": "cao-van-toepassing-omdat",
+            "newValue": "algemeen-verbindend",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-48",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "cao-van",
+            "oldValue": 1724709600000,
+            "newPath": "cao-van",
+            "newValue": 1724709600000,
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-49",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "cao-tot",
+            "oldValue": 1767135600000,
+            "newPath": "cao-tot",
+            "newValue": 1767135600000,
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-50",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "toepassingsperiode-van",
+            "oldValue": 1724709600000,
+            "newPath": "toepassingsperiode-van",
+            "newValue": 1724709600000,
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-51",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "onregelmatigheids-toeslagen/enabled",
+            "oldValue": true,
+            "newPath": "onregelmatigheids-toeslagen/enabled",
+            "newValue": true,
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-52",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "onregelmatigheids-toeslagen[0].amount-type",
+            "oldValue": "percentage",
+            "newPath": "onregelmatigheids-toeslagen[0].amount-type",
+            "newValue": "percentage",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-53",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "onregelmatigheids-toeslagen[0].amount-type/percentage/percentage",
+            "oldValue": "100",
+            "newPath": "onregelmatigheids-toeslagen[0].amount-type/percentage/percentage",
+            "newValue": "100",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-54",
+            "status": "getransformeerd",
+            "statusLabel": "waarde genormaliseerd",
+            "oldPath": "onregelmatigheids-toeslagen[0].amount-type/percentage/basis",
+            "oldValue": "percentageHourlyRate",
+            "newPath": "onregelmatigheids-toeslagen[0].amount-type/percentage/basis",
+            "newValue": "HourlyRate",
+            "message": "De waarde staat op hetzelfde antwoordpad, maar is genormaliseerd naar de schrijfwijze van de nieuwe standaard."
+          },
+          {
+            "id": "audit-55",
+            "status": "getransformeerd",
+            "statusLabel": "waarde genormaliseerd",
+            "oldPath": "onregelmatigheids-toeslagen[0].per",
+            "oldValue": "hour",
+            "newPath": "onregelmatigheids-toeslagen[0].per",
+            "newValue": "Hour",
+            "message": "De waarde staat op hetzelfde antwoordpad, maar is genormaliseerd naar de schrijfwijze van de nieuwe standaard."
+          },
+          {
+            "id": "audit-56",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "onregelmatigheids-toeslagen[0].cumulatief",
+            "oldValue": "nee",
+            "newPath": "onregelmatigheids-toeslagen[0].cumulatief",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-57",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "onregelmatigheids-toeslagen[0].toepassingsperiodes-type",
+            "oldValue": "altijd",
+            "newPath": "onregelmatigheids-toeslagen[0].toepassingsperiodes-type",
+            "newValue": "altijd",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-58",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "onregelmatigheids-toeslagen[0].afbouwregeling",
+            "oldValue": "nee",
+            "newPath": "onregelmatigheids-toeslagen[0].afbouwregeling",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-59",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "overwerktoeslag/enabled",
+            "oldValue": true,
+            "newPath": "overwerktoeslag/enabled",
+            "newValue": true,
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-60",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "overwerktoeslag[0].amount-type",
+            "oldValue": "percentage",
+            "newPath": "overwerktoeslag[0].amount-type",
+            "newValue": "percentage",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-61",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "overwerktoeslag[0].amount-type/percentage/percentage",
+            "oldValue": "35",
+            "newPath": "overwerktoeslag[0].amount-type/percentage/percentage",
+            "newValue": "35",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-62",
+            "status": "getransformeerd",
+            "statusLabel": "waarde genormaliseerd",
+            "oldPath": "overwerktoeslag[0].amount-type/percentage/basis",
+            "oldValue": "percentageHourlyRate",
+            "newPath": "overwerktoeslag[0].amount-type/percentage/basis",
+            "newValue": "HourlyRate",
+            "message": "De waarde staat op hetzelfde antwoordpad, maar is genormaliseerd naar de schrijfwijze van de nieuwe standaard."
+          },
+          {
+            "id": "audit-63",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "overwerktoeslag[0].voorwaarden",
+            "oldValue": "uitsluitend van toepassing op voltijdswerknemers.",
+            "newPath": "overwerktoeslag[0].voorwaarden",
+            "newValue": "uitsluitend van toepassing op voltijdswerknemers.",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-64",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "overwerktoeslag[0].cumulatief",
+            "oldValue": "nee",
+            "newPath": "overwerktoeslag[0].cumulatief",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-65",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "overwerktoeslag[0].toepassingsperiodes-type",
+            "oldValue": "altijd",
+            "newPath": "overwerktoeslag[0].toepassingsperiodes-type",
+            "newValue": "altijd",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-66",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "overwerktoeslag[0].afbouwregeling",
+            "oldValue": "nee",
+            "newPath": "overwerktoeslag[0].afbouwregeling",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-67",
+            "status": "getransformeerd",
+            "statusLabel": "waarde genormaliseerd",
+            "oldPath": "overwerktoeslag[0].per",
+            "oldValue": "hour",
+            "newPath": "overwerktoeslag[0].per",
+            "newValue": "Hour",
+            "message": "De waarde staat op hetzelfde antwoordpad, maar is genormaliseerd naar de schrijfwijze van de nieuwe standaard."
+          },
+          {
+            "id": "audit-68",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "hoeveel-vakantiebijslag/percentage-van-periodeloon",
+            "oldValue": true,
+            "newPath": "hoeveel-vakantiebijslag/percentage-van-periodeloon",
+            "newValue": true,
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-69",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "hoeveel-vakantiebijslag/percentage-van-periodeloon/percentage",
+            "oldValue": "8.25",
+            "newPath": "hoeveel-vakantiebijslag/percentage-van-periodeloon/percentage",
+            "newValue": "8.25",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-70",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "welke-reiskostenvergoedingen-kent-jouw-onderneming/eigen-vervoer",
+            "oldValue": true,
+            "newPath": "welke-reiskostenvergoedingen-kent-jouw-onderneming/eigen-vervoer",
+            "newValue": true,
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-71",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "reiskostenvergoeding-eigen-vervoer-type",
+            "oldValue": "standaard-tarief",
+            "newPath": "reiskostenvergoeding-eigen-vervoer-type",
+            "newValue": "standaard-tarief",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-72",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "reiskostenvergoeding-eigen-vervoer-voorwaarden",
+            "oldValue": "wordt per dienst uitbetaald. ",
+            "newPath": "reiskostenvergoeding-eigen-vervoer-voorwaarden",
+            "newValue": "wordt per dienst uitbetaald. ",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-73",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "vergoeding-reistijd",
+            "oldValue": "nee",
+            "newPath": "vergoeding-reistijd",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-74",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "vergoeding-stand-by-piket-consignatie-bereikbaarheidsdiensten",
+            "oldValue": "nee",
+            "newPath": "vergoeding-stand-by-piket-consignatie-bereikbaarheidsdiensten",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-75",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "vergoeding-zorgverzekering",
+            "oldValue": "nee",
+            "newPath": "vergoeding-zorgverzekering",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-76",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "thuiswerkvergoeding",
+            "oldValue": "nee",
+            "newPath": "thuiswerkvergoeding",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-77",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "mobiliteitsregeling",
+            "oldValue": "nee",
+            "newPath": "mobiliteitsregeling",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-78",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "kostenvergoedingen/geen",
+            "oldValue": true,
+            "newPath": "kostenvergoedingen/geen",
+            "newValue": true,
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-79",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "eenmalige-uitkeringen-bekend",
+            "oldValue": "nee",
+            "newPath": "eenmalige-uitkeringen-bekend",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-80",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "vaste-uitkering-van-toepassing",
+            "oldValue": "nee",
+            "newPath": "vaste-uitkering-van-toepassing",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-81",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "jubileumuitkering-van-toepassing",
+            "oldValue": "nee",
+            "newPath": "jubileumuitkering-van-toepassing",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-82",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "variabele-uitkering-van-toepassing",
+            "oldValue": "nee",
+            "newPath": "variabele-uitkering-van-toepassing",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-83",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "wachtdagen",
+            "oldValue": "nee",
+            "newPath": "wachtdagen",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-84",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "adv-regeling",
+            "oldValue": "nee",
+            "newPath": "adv-regeling",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-85",
+            "status": "getransformeerd",
+            "statusLabel": "waarde genormaliseerd",
+            "oldPath": "vakantiedagen/type",
+            "oldValue": "day",
+            "newPath": "vakantiedagen/type",
+            "newValue": "Day",
+            "message": "De waarde staat op hetzelfde antwoordpad, maar is genormaliseerd naar de schrijfwijze van de nieuwe standaard."
+          },
+          {
+            "id": "audit-86",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "vakantiedagen/aantal",
+            "oldValue": "25",
+            "newPath": "vakantiedagen/aantal",
+            "newValue": "25",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-87",
+            "status": "getransformeerd",
+            "statusLabel": "waarde genormaliseerd",
+            "oldPath": "vakantiedagen/tijdvak",
+            "oldValue": "year",
+            "newPath": "vakantiedagen/tijdvak",
+            "newValue": "Year",
+            "message": "De waarde staat op hetzelfde antwoordpad, maar is genormaliseerd naar de schrijfwijze van de nieuwe standaard."
+          },
+          {
+            "id": "audit-88",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "extra-vakantiedagen-specifiek/duur-dienstverband",
+            "oldValue": true,
+            "newPath": "extra-vakantiedagen-specifiek/duur-dienstverband",
+            "newValue": true,
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-89",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "extra-vakantiedagen-specifiek/duur-dienstverband/dagen",
+            "oldValue": "1",
+            "newPath": "extra-vakantiedagen-specifiek/duur-dienstverband/dagen",
+            "newValue": "1",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-90",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "extra-vakantiedagen-specifiek/duur-dienstverband/jaar",
+            "oldValue": "10",
+            "newPath": "extra-vakantiedagen-specifiek/duur-dienstverband/jaar",
+            "newValue": "10",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-91",
+            "status": "verplaatst",
+            "statusLabel": "waarde teruggevonden",
+            "oldPath": "bijzonder-verlof",
+            "oldValue": "ja",
+            "newPath": "beloningen[0].periodieke-verhogingen",
+            "newValue": "ja",
+            "message": "Dezelfde waarde is teruggevonden op een ander antwoordpad."
+          },
+          {
+            "id": "audit-92",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "bijzonder-verlof_ja_namelijk",
+            "oldValue": "op grond van wet",
+            "newPath": "bijzonder-verlof_ja_namelijk",
+            "newValue": "op grond van wet",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-93",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "tijd-voor-tijd",
+            "oldValue": "nee",
+            "newPath": "tijd-voor-tijd",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-94",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "wazo-aanvulling",
+            "oldValue": "nee",
+            "newPath": "wazo-aanvulling",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-95",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "verplichte-aanwending-verlof",
+            "oldValue": "nee",
+            "newPath": "verplichte-aanwending-verlof",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-96",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "welke-feestdagen",
+            "oldValue": "Nieuwjaarsdag\nTweede Paasdag\nKoningsdag\nBevrijdingsdag (5 mei) in lustrumjaar\nHemelvaartsdag\nTweede Pinksterdag\nEerste Kerstdag (25 december)\nTweede Kerstdag (26 december)\n",
+            "newPath": "welke-feestdagen",
+            "newValue": "Nieuwjaarsdag\nTweede Paasdag\nKoningsdag\nBevrijdingsdag (5 mei) in lustrumjaar\nHemelvaartsdag\nTweede Pinksterdag\nEerste Kerstdag (25 december)\nTweede Kerstdag (26 december)\n",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-97",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "feestdagen-niet-elk-jaar",
+            "oldValue": "ja",
+            "newPath": "feestdagen-niet-elk-jaar",
+            "newValue": "ja",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-98",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "aantal-feestdagen",
+            "oldValue": "7",
+            "newPath": "aantal-feestdagen",
+            "newValue": "7",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-99",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "persoonlijke-feestdagen",
+            "oldValue": "nee",
+            "newPath": "persoonlijke-feestdagen",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-100",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "feestdagen-niet-elk-jaar_voorwaarden",
+            "oldValue": "Bevrijdingsdag (5 mei) in lustrumjaar dus 1x per 5 jaar. ",
+            "newPath": "feestdagen-niet-elk-jaar_voorwaarden",
+            "newValue": "Bevrijdingsdag (5 mei) in lustrumjaar dus 1x per 5 jaar. ",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-101",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "waarde-verlofdag",
+            "oldValue": "nee",
+            "newPath": "waarde-verlofdag",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-102",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "individueel-keuzebudget",
+            "oldValue": "nee",
+            "newPath": "individueel-keuzebudget",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-103",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "pensioenregeling",
+            "oldValue": "ja",
+            "newPath": "pensioenregeling",
+            "newValue": "ja",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-104",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "werkgeverspremie-percentage",
+            "oldValue": "19.09",
+            "newPath": "werkgeverspremie-percentage",
+            "newValue": "19.09",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-105",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "pensioen-franchise",
+            "oldValue": "nee",
+            "newPath": "pensioen-franchise",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-106",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "duurzame-inzetbaarheid-regelingen/opleidingen/budget",
+            "oldValue": "nee-gemiddeld",
+            "newPath": "duurzame-inzetbaarheid-regelingen/opleidingen/budget",
+            "newValue": "nee-gemiddeld",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-107",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "vitaliteit-gezondheid-regelingen/geen",
+            "oldValue": true,
+            "newPath": "vitaliteit-gezondheid-regelingen/geen",
+            "newValue": true,
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-108",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "duurzame-inzetbaarheid-regelingen/geen",
+            "oldValue": true,
+            "newPath": "duurzame-inzetbaarheid-regelingen/geen",
+            "newValue": true,
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-109",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "verplichte-scholing",
+            "oldValue": "nee",
+            "newPath": "verplichte-scholing",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-110",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "verplichte-scholing-tijd-type",
+            "oldValue": "hour",
+            "newPath": "verplichte-scholing-tijd-type",
+            "newValue": "hour",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-111",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "duurzame-samenleving-budget",
+            "oldValue": "nee-gemiddeld",
+            "newPath": "duurzame-samenleving-budget",
+            "newValue": "nee-gemiddeld",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-112",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "aanvullende-sociale-zekerheidsregelingen/geen",
+            "oldValue": true,
+            "newPath": "aanvullende-sociale-zekerheidsregelingen/geen",
+            "newValue": true,
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          },
+          {
+            "id": "audit-113",
+            "status": "zelfde-pad",
+            "statusLabel": "1 op 1 overgenomen",
+            "oldPath": "overige-regelingen-ja-nee",
+            "oldValue": "nee",
+            "newPath": "overige-regelingen-ja-nee",
+            "newValue": "nee",
+            "message": "De waarde staat ongewijzigd op hetzelfde antwoordpad."
+          }
+        ],
+        "valueAuditSummary": {
+          "total": 114,
+          "exact": 105,
+          "moved": 1,
+          "transformed": 8,
+          "legacyOnly": 0,
+          "missing": 0
+        },
+        "reviewItems": [
+          {
+            "id": "bijzonder-verlof-0-hoeveel",
+            "severity": "blocking",
+            "section": "Verlof",
+            "label": "Bijzonder verlof: hoeveelheid",
+            "path": [
+              "bijzonder-verlof",
+              0,
+              "hoeveel"
+            ],
+            "inputType": "number",
+            "currentValue": "",
+            "oldValue": "op grond van wet",
+            "message": "De oude versie bevatte alleen tekst. Vul in hoeveel verlof hoort bij deze regeling."
+          },
+          {
+            "id": "opdrachtgever-naam",
+            "severity": "blocking",
+            "section": "Identiteit",
+            "label": "Naam opdrachtgever",
+            "path": [
+              "opdrachtgever-naam"
+            ],
+            "inputType": "text",
+            "currentValue": " ",
+            "message": "Dit veld is leeg of bevat alleen spaties. Controleer of dit bewust is."
+          },
+          {
+            "id": "opdrachtgever-kvk",
+            "severity": "blocking",
+            "section": "Identiteit",
+            "label": "KvK of identificatienummer",
+            "path": [
+              "opdrachtgever-kvk"
+            ],
+            "inputType": "text",
+            "currentValue": " ",
+            "message": "Dit veld is leeg of bevat alleen spaties. Controleer of dit bewust is."
+          }
+        ],
+        "standardCompatibility": {
+          "available": false,
+          "knownSlugCount": 0,
+          "answerKeysNotSeenInLatestBundle": [],
+          "latestSlugsNotAnswered": []
+        }
+      },
+      "finalizedAt": "2026-05-22T14:29:28.966Z",
+      "reviewItems": [],
+      "openBlockingItems": 0
+    },
+    "legacyAnswers": {
+      "bijzonder-verlof_ja_namelijk": "op grond van wet",
+      "hoeveel-vakantiebijslag/percentage-van-periodeloon": true,
+      "hoeveel-vakantiebijslag/percentage-van-periodeloon/percentage": "8.25",
+      "invuller-email": " ",
+      "invuller-functie": "Eigenaar",
+      "invuller-naam": " ",
+      "invuller-telefoon": " ",
+      "pensioen-franchise": "nee",
+      "reiskostenvergoeding-eigen-vervoer-type": "standaard-tarief",
+      "reiskostenvergoeding-eigen-vervoer-voorwaarden": "wordt per dienst uitbetaald. ",
+      "werkgeverspremie-percentage": "19.09"
+    }
+  },
+  "documentId": {
+    "value": "159489a3-fc9e-4926-b6e1-e799e6056e04",
+    "schemeAgencyId": "Customer"
+  },
+  "issued": "2026-05-22T14:29:28.966Z",
+  "effectivePeriod": {
+    "validFrom": "2024-08-26",
+    "validTo": "2025-12-30"
+  },
+  "customer": {
+    "name": "Test opdrachtgever",
+    "legalId": [
+      {
+        "value": "12345678",
+        "schemeAgencyId": "KvK"
+      }
+    ],
+    "personContacts": [
+      {
+        "name": {
+          "formattedName": " "
+        },
+        "communication": {
+          "email": [
+            {
+              "address": " "
+            }
+          ],
+          "phone": [
+            {
+              "formattedNumber": " "
+            }
+          ]
+        },
+        "positionTitle": "Eigenaar"
+      }
+    ]
+  },
+  "labourAgreements": {
+    "industryIdentifier": [
+      {
+        "value": "Dierhouderrij"
+      }
+    ],
+    "customLabourAgreement": false,
+    "collectiveLabourAgreement": {
+      "name": "Dierhouderrij",
+      "id": {
+        "value": "1945"
+      },
+      "basedOn": "algemeen-verbindend",
+      "effectivePeriod": {
+        "validFrom": "2024-08-26",
+        "validTo": "2025-12-30"
+      }
+    }
+  },
+  "positionProfile": [
+    {
+      "positionTitle": "Medewerker huishoudelijke dienst",
+      "positionId": {
+        "value": "SF.01"
+      },
+      "origin": {
+        "type": "Unknown"
+      }
+    },
+    {
+      "positionTitle": "Assistent dierverzorger I",
+      "positionId": {
+        "value": "DH.01.I"
+      },
+      "origin": {
+        "type": "Unknown"
+      }
+    },
+    {
+      "positionTitle": "Assistent dierverzorger II",
+      "positionId": {
+        "value": "DH.01.II"
+      },
+      "origin": {
+        "type": "Unknown"
+      }
+    },
+    {
+      "positionTitle": "Dierverzorger I",
+      "positionId": {
+        "value": "DH.02.I"
+      },
+      "origin": {
+        "type": "Unknown"
+      }
+    },
+    {
+      "positionTitle": "Dierverzorger II",
+      "positionId": {
+        "value": "DH.02.II"
+      },
+      "origin": {
+        "type": "Unknown"
+      }
+    }
+  ],
+  "remuneration": [
+    {
+      "workDuration": {
+        "valuePerWeek": 38,
+        "amount": {
+          "value": 1,
+          "unitCode": "Hour"
+        },
+        "interval": {
+          "value": 1,
+          "unitCode": "Week"
+        }
+      },
+      "interval": {
+        "value": 1,
+        "unitCode": "Week"
+      },
+      "salaryScale": [
+        {
+          "name": "Medewerker Huishoudelijke dienst",
+          "currency": "EUR"
+        },
+        {
+          "name": "Assistent dierverzorger I",
+          "currency": "EUR"
+        },
+        {
+          "name": "Assistent dierverzorger II",
+          "currency": "EUR"
+        },
+        {
+          "name": "Dierverzorger I",
+          "currency": "EUR"
+        },
+        {
+          "name": "Dierverzorger II",
+          "currency": "EUR"
+        }
+      ],
+      "individualSalaryIncrease": [
+        {
+          "line": {
+            "amount": {
+              "value": 0,
+              "unitCode": "Percentage",
+              "baseAmount": {
+                "unitCode": "YearlyRate"
+              }
+            },
+            "interval": {
+              "value": 1,
+              "unitCode": "Year"
+            },
+            "conditions": [
+              {
+                "conditionType": "Text",
+                "description": "volgens de CAO "
+              }
+            ]
+          }
+        }
+      ],
+      "origin": {
+        "type": "Unknown"
+      }
+    }
+  ],
+  "holidayAllowance": [
+    {
+      "name": "Vakantiebijslag",
+      "origin": {
+        "type": "Unknown"
+      },
+      "line": [
+        {
+          "amount": {
+            "value": 8.25,
+            "unitCode": "Percentage",
+            "baseAmount": {
+              "unitCode": "YearlyRate"
+            }
+          },
+          "interval": {
+            "value": 1,
+            "unitCode": "Year"
+          }
+        }
+      ]
+    }
+  ],
+  "allowance": [
+    {
+      "name": "Reiskostenvergoeding woon- werk verkeer eigen auto / fiets / bromfiets / anders.",
+      "typeCode": "EA103",
+      "origin": {
+        "type": "Unknown"
+      },
+      "line": [
+        {
+          "amount": {
+            "value": 0.23,
+            "unitCode": "Euro",
+            "baseAmount": {
+              "unitCode": "Fixed"
+            }
+          },
+          "interval": {
+            "value": 1,
+            "unitCode": "Kilometer"
+          },
+          "conditions": [
+            {
+              "conditionType": "Text",
+              "description": "wordt per dienst uitbetaald. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Onregelmatigheids- toeslagen (waaronder feestdagen)",
+      "typeCode": "HT320",
+      "origin": {
+        "type": "Unknown"
+      },
+      "line": [
+        {
+          "amount": {
+            "value": 100,
+            "unitCode": "Percentage",
+            "baseAmount": {
+              "unitCode": "HourlyRate"
+            }
+          },
+          "interval": {
+            "value": 1,
+            "unitCode": "Hour"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Overwerk",
+      "typeCode": "HT200",
+      "origin": {
+        "type": "Unknown"
+      },
+      "line": [
+        {
+          "amount": {
+            "value": 35,
+            "unitCode": "Percentage",
+            "baseAmount": {
+              "unitCode": "HourlyRate"
+            }
+          },
+          "interval": {
+            "value": 1,
+            "unitCode": "Hour"
+          },
+          "conditions": [
+            {
+              "conditionType": "Text",
+              "description": "uitsluitend van toepassing op voltijdswerknemers."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sickPay": [
+    {
+      "name": "Loondoorbetaling bij ziekte",
+      "origin": {
+        "type": "Unknown"
+      },
+      "line": [
+        {
+          "amount": {
+            "value": 100,
+            "unitCode": "Percentage",
+            "baseAmount": {
+              "unitCode": "HourlyRate"
+            }
+          },
+          "interval": {
+            "value": 1,
+            "unitCode": "Hour"
+          },
+          "conditions": [
+            {
+              "conditionType": "Text",
+              "description": "dit is voor de 1ste 6 maanden. na 6 maanden wijzigt het naar 90% na 12 maanden wijzigt het naar 75% of 85% afhankeijk van hoe de medewerker meewerkt met de reintegratie. "
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "leave": [
+    {
+      "name": "Vakantiedagen",
+      "origin": {
+        "type": "Unknown"
+      },
+      "paidLeave": [
+        {
+          "amount": {
+            "value": 25,
+            "unitCode": "Day",
+            "baseAmount": {
+              "unitCode": "Fixed"
+            }
+          },
+          "interval": {
+            "value": 1,
+            "unitCode": "Year"
+          }
+        },
+        {
+          "amount": {
+            "value": 1,
+            "unitCode": "Day",
+            "baseAmount": {
+              "unitCode": "Fixed"
+            }
+          },
+          "interval": {
+            "value": 1,
+            "unitCode": "Year"
+          },
+          "conditions": [
+            {
+              "conditionType": "Text",
+              "description": "Totaal extra aantal vakantiedagen vanaf 10 jaar dienstverband"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bijzonder verlof",
+      "origin": {
+        "type": "Unknown"
+      },
+      "specialLeave": [
+        {
+          "conditions": [
+            {
+              "conditionType": "Text",
+              "description": "op grond van wet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Feestdagen",
+      "origin": {
+        "type": "Unknown"
+      },
+      "holidays": [
+        {
+          "amount": {
+            "value": 7,
+            "unitCode": "Day",
+            "baseAmount": {
+              "unitCode": "Fixed"
+            }
+          },
+          "interval": {
+            "value": 1,
+            "unitCode": "Year"
+          },
+          "conditions": [
+            {
+              "conditionType": "Text",
+              "description": "Feestdagen die niet elk jaar worden toegekend, en hun voorwaarden: Bevrijdingsdag (5 mei) in lustrumjaar dus 1x per 5 jaar. "
+            }
+          ],
+          "name": "Nieuwjaarsdag, Tweede Paasdag, Koningsdag, Bevrijdingsdag (5 mei) in lustrumjaar, Hemelvaartsdag, Tweede Pinksterdag, Eerste Kerstdag (25 december), Tweede Kerstdag (26 december)"
+        }
+      ]
+    }
+  ],
+  "pension": [
+    {
+      "name": "Pensioenregeling",
+      "origin": {
+        "type": "Unknown"
+      },
+      "line": [
+        {
+          "amount": {
+            "value": 19.09,
+            "unitCode": "Percentage",
+            "baseAmount": {
+              "unitCode": "YearlyRate",
+              "baseType": "Pension"
+            }
+          },
+          "interval": {
+            "value": 1,
+            "unitCode": "Year"
+          },
+          "contributionSource": "Employer"
+        }
+      ]
+    }
+  ],
+  "baseDefinition": [
+    {
+      "baseType": "Pension",
+      "remunerationIndicator": false,
+      "holidayAllowanceIndicator": false,
+      "paidLeaveDayIndicator": false,
+      "allAllowancesIndicator": false
+    }
+  ]
+}

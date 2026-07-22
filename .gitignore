@@ -1,0 +1,14 @@
+# Secrets - nooit naar GitHub
+.env
+.env.local
+.env.*.local
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# OS-bestanden
+.DS_Store
+Thumbs.db

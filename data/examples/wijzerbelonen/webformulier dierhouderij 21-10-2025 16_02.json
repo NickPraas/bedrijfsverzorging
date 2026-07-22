@@ -1,0 +1,545 @@
+{
+  "leave": [
+    {
+      "name": "Vakantiedagen",
+      "paidLeave": [
+        {
+          "amount": {
+            "value": 25,
+            "unitCode": "day"
+          },
+          "intervalCode": {
+            "value": "1",
+            "unitCode": "year"
+          }
+        },
+        {
+          "amount": {
+            "value": 1
+          },
+          "intervalCode": {
+            "value": "1",
+            "unitCode": "year"
+          },
+          "conditions": [
+            {
+              "conditionType": "employmentDurationCondition",
+              "description": "Totaal aantal vakantiedagen vanaf 10 jaar dienstverband"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bijzonder verlof",
+      "specialLeave": {
+        "description": "op grond van wet"
+      }
+    },
+    {
+      "name": "Feestdagen",
+      "holidays": [
+        {
+          "amount": {
+            "value": 7
+          },
+          "name": [
+            "Nieuwjaarsdag",
+            "Tweede Paasdag",
+            "Koningsdag",
+            "Bevrijdingsdag (5 mei) in lustrumjaar",
+            "Hemelvaartsdag",
+            "Tweede Pinksterdag",
+            "Eerste Kerstdag (25 december)",
+            "Tweede Kerstdag (26 december)"
+          ],
+          "conditions": [
+            {
+              "conditionType": "textualCondition",
+              "description": "Voorwaarden voor feestdagen die niet elk jaar worden toegekend: Bevrijdingsdag (5 mei) in lustrumjaar dus 1x per 5 jaar. "
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "documentId": {
+    "value": "159489a3-fc9e-4926-b6e1-e799e6056e04",
+    "schemeAgencyId": "Customer"
+  },
+  "id": {
+    "value": " "
+  },
+  "effectivePeriod": {
+    "validFrom": "2024-08-27"
+  },
+  "customer": {
+    "name": " ",
+    "legalId": [
+      {
+        "value": " ",
+        "schemeAgencyId": "KvK"
+      }
+    ],
+    "personContacts": {
+      "name": {
+        "formattedName": " "
+      },
+      "communication": {
+        "email": {
+          "address": " "
+        },
+        "phone": {
+          "formattedNumber": " "
+        }
+      },
+      "positionTitle": "Eigenaar"
+    }
+  },
+  "labourAgreements": {
+    "industryIdentifiers": {
+      "value": [
+        "Dierhouderrij"
+      ]
+    },
+    "customLabourAgreement": false,
+    "collectiveLabourAgreement": {
+      "name": "Dierhouderrij",
+      "id": {
+        "value": "1945"
+      },
+      "basedOn": "algemeen-verbindend",
+      "effectivePeriod": {
+        "validFrom": "2024-08-27",
+        "validTo": "2025-12-31"
+      }
+    }
+  },
+  "remuneration": [
+    {
+      "workDuration": {
+        "value": 38
+      },
+      "intervalCode": {
+        "value": "week"
+      },
+      "salaryScale": [
+        {
+          "name": "Medewerker Huishoudelijke dienst"
+        },
+        {
+          "name": "Assistent dierverzorger I"
+        },
+        {
+          "name": "Assistent dierverzorger II"
+        },
+        {
+          "name": "Dierverzorger I"
+        },
+        {
+          "name": "Dierverzorger II"
+        }
+      ],
+      "individualSalaryIncreaseRate": [
+        {
+          "line": {
+            "amount": {
+              "value": "0",
+              "unitCode": "percentage",
+              "baseAmount": {
+                "unitCode": "percentageYearlyRate"
+              }
+            },
+            "intervalCode": {
+              "value": "1",
+              "unitCode": "year"
+            },
+            "conditions": [
+              {
+                "conditionType": "textualCondition",
+                "description": "Ja: null"
+              }
+            ]
+          },
+          "expenseDate": "2026-01-01"
+        }
+      ]
+    }
+  ],
+  "positionProfile": [
+    {
+      "positionTitle": "Medewerker huishoudelijke dienst",
+      "positionId": {
+        "value": "SF.01"
+      },
+      "salaryScale": [
+        "Standaard salaristabel - Medewerker Huishoudelijke dienst"
+      ]
+    },
+    {
+      "positionTitle": "Assistent dierverzorger I",
+      "positionId": {
+        "value": "DH.01.I"
+      },
+      "salaryScale": [
+        "Standaard salaristabel - Assistent dierverzorger I"
+      ]
+    },
+    {
+      "positionTitle": "Assistent dierverzorger II",
+      "positionId": {
+        "value": "DH.01.II"
+      },
+      "salaryScale": [
+        "Standaard salaristabel - Assistent dierverzorger II"
+      ]
+    },
+    {
+      "positionTitle": "Dierverzorger I",
+      "positionId": {
+        "value": "DH.02.I"
+      },
+      "salaryScale": [
+        "Standaard salaristabel - Dierverzorger I"
+      ]
+    },
+    {
+      "positionTitle": "Dierverzorger II",
+      "positionId": {
+        "value": "DH.02.II"
+      },
+      "salaryScale": [
+        "Standaard salaristabel - Dierverzorger II"
+      ]
+    }
+  ],
+  "holidayAllowance": [
+    {
+      "name": "percentage van het periodeloon",
+      "line": [
+        {
+          "amount": {
+            "unitCode": "percentage",
+            "baseAmount": {
+              "unitCode": "percentageYearlyRate"
+            },
+            "value": "8.25"
+          },
+          "intervalCode": {
+            "value": "1",
+            "unitCode": "year"
+          }
+        }
+      ]
+    }
+  ],
+  "allowance": [
+    {
+      "name": "Reiskostenvergoeding woon- werk verkeer eigen auto / fiets / bromfiets / anders.",
+      "typeCode": {
+        "value": "EA103"
+      },
+      "line": [
+        {
+          "amount": {
+            "value": "0.23",
+            "unitCode": "euro",
+            "baseAmount": {
+              "unitCode": "fixed"
+            }
+          },
+          "intervalCode": {
+            "value": "1",
+            "unitCode": "kilometer"
+          },
+          "conditions": [
+            {
+              "conditionType": "textualCondition",
+              "description": "wordt per dienst uitbetaald. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Onregelmatigheids- toeslagen (waaronder feestdagen)",
+      "typeCode": {
+        "value": "HT320"
+      },
+      "line": [
+        {
+          "amount": {
+            "value": "100",
+            "unitCode": "percentage",
+            "baseAmount": {
+              "unitCode": "percentageHourlyRate"
+            }
+          },
+          "intervalCode": {
+            "value": "1",
+            "unitCode": "hour"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Overwerk",
+      "typeCode": {
+        "value": "HT200"
+      },
+      "line": [
+        {
+          "amount": {
+            "value": "35",
+            "unitCode": "percentage",
+            "baseAmount": {
+              "unitCode": "percentageHourlyRate"
+            }
+          },
+          "intervalCode": {
+            "value": "1",
+            "unitCode": "hour"
+          },
+          "conditions": [
+            {
+              "conditionType": "textualCondition",
+              "value": "uitsluitend van toepassing op voltijdswerknemers."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sickPay": [
+    {
+      "name": "Loondoorbetaling bij ziekte",
+      "line": [
+        {
+          "amount": {
+            "value": "100",
+            "unitCode": "percentage",
+            "baseAmount": {
+              "unitCode": "percentageHourlyRate"
+            }
+          },
+          "intervalCode": {
+            "value": "1",
+            "unitCode": "hour"
+          },
+          "conditions": [
+            {
+              "conditionType": "textualCondition",
+              "description": "dit is voor de 1ste 6 maanden. na 6 maanden wijzigt het naar 90% na 12 maanden wijzigt het naar 75% of 85% afhankeijk van hoe de medewerker meewerkt met de reintegratie. "
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pension": [
+    {
+      "line": [
+        {
+          "amount": {
+            "value": "19.09",
+            "unitCode": "percentage",
+            "baseAmount": {
+              "unitCode": "percentageYearlyRate"
+            }
+          },
+          "intervalCode": {
+            "value": "1",
+            "unitCode": "year"
+          }
+        }
+      ]
+    }
+  ],
+  "__webform_data__": {
+    "appVersion": "1.0.15",
+    "note": "Generated with Wijzerbelonen UGB webformulier v1.0.15. Powered by SETU",
+    "localStorageDataVersion": 2,
+    "date": 1761055363220,
+    "activeSectionIndex": 10,
+    "activeSubSectionIndex": 0,
+    "answers": {
+      "functie-groepen": [
+        {
+          "titel": "Medewerker huishoudelijke dienst",
+          "id": "SF.01",
+          "salarisschalen": "Standaard salaristabel - Medewerker Huishoudelijke dienst"
+        },
+        {
+          "titel": "Assistent dierverzorger I",
+          "salarisschalen": "Standaard salaristabel - Assistent dierverzorger I",
+          "id": "DH.01.I"
+        },
+        {
+          "titel": "Assistent dierverzorger II",
+          "salarisschalen": "Standaard salaristabel - Assistent dierverzorger II",
+          "id": "DH.01.II"
+        },
+        {
+          "titel": "Dierverzorger I",
+          "salarisschalen": "Standaard salaristabel - Dierverzorger I",
+          "id": "DH.02.I"
+        },
+        {
+          "titel": "Dierverzorger II",
+          "salarisschalen": "Standaard salaristabel - Dierverzorger II",
+          "id": "DH.02.II"
+        }
+      ],
+      "overige-regelingen": [],
+      "beloningen": [
+        {
+          "naam": "Standaard salaristabel",
+          "salarisschalen": [
+            {
+              "stappen": [],
+              "naam": "Medewerker Huishoudelijke dienst"
+            },
+            {
+              "stappen": [
+                {}
+              ],
+              "naam": "Assistent dierverzorger I"
+            },
+            {
+              "stappen": [
+                {}
+              ],
+              "naam": "Assistent dierverzorger II"
+            },
+            {
+              "stappen": [
+                {}
+              ],
+              "naam": "Dierverzorger I"
+            },
+            {
+              "stappen": [
+                {}
+              ],
+              "naam": "Dierverzorger II"
+            }
+          ],
+          "normale-arbeidsduur": 38,
+          "beloning-vastgesteld": "per-week",
+          "uurlonen-vastgelegd": "nee",
+          "werkervaring-inschaling": "nee",
+          "periodieke-verhogingen": "ja",
+          "periodieke-verhogingen-ja": true,
+          "periodieke-verhogingen-ja/wanneer": "vast-moment",
+          "periodieke-verhogingen-ja/wanneer/vast-moment/namelijk": 1767222000000,
+          "periodieke-verhogingen-ja/berekening": "vast-percentage",
+          "periodieke-verhogingen-andere-verhogingen/namelijk": "Volgens de CAO een periodiek per functiejaar. ",
+          "periodieke-verhogingen-andere-verhogingen/wanneer": "vast-moment",
+          "periodieke-verhogingen-ja/namelijk": "volgens de CAO ",
+          "periodieke-verhogingen-andere-verhogingen/wanneer/vast-moment/namelijk": 1767222000000,
+          "periodieke-verhogingen-andere-verhogingen/berekening": "vast-percentage",
+          "periodieke-verhogingen-ja/berekening/vast-percentage/namelijk": "0",
+          "initiele-eenmalige-verhogingen": "nee"
+        }
+      ],
+      "loondoorbetaling-bij-ziekte": [
+        {
+          "percentage": "100",
+          "percentage_bedrag": "percentageHourlyRate",
+          "percentage_per_tijdvak": "hour",
+          "voorwaarden": "dit is voor de 1ste 6 maanden. na 6 maanden wijzigt het naar 90% na 12 maanden wijzigt het naar 75% of 85% afhankeijk van hoe de medewerker meewerkt met de reintegratie. "
+        }
+      ],
+      "opdrachtgever-naam": " ",
+      "opdrachtgever-kvk": " ",
+      "opdrachtgever-kvk-type": "KvK",
+      "sector": "Dierhouderrij",
+      "invuller-naam": " ",
+      "invuller-email": " ",
+      "invuller-telefoon": " ",
+      "invuller-functie": "Eigenaar",
+      "cao-of-regeling": "cao-van-toepassing",
+      "cao-naam": "Dierhouderrij",
+      "cao-nummer": "1945",
+      "cao-van-toepassing-omdat": "algemeen-verbindend",
+      "cao-van": 1724709600000,
+      "cao-tot": 1767135600000,
+      "id": " ",
+      "toepassingsperiode-van": 1724709600000,
+      "onregelmatigheids-toeslagen/enabled": true,
+      "onregelmatigheids-toeslagen": [
+        {
+          "amount-type": "percentage",
+          "amount-type/percentage/percentage": "100",
+          "amount-type/percentage/basis": "percentageHourlyRate",
+          "per": "hour",
+          "cumulatief": "nee",
+          "toepassingsperiodes-type": "altijd",
+          "toepassingsperiodes": [
+            {}
+          ],
+          "afbouwregeling": "nee"
+        }
+      ],
+      "overwerktoeslag/enabled": true,
+      "overwerktoeslag": [
+        {
+          "amount-type": "percentage",
+          "amount-type/percentage/percentage": "35",
+          "amount-type/percentage/basis": "percentageHourlyRate",
+          "voorwaarden": "uitsluitend van toepassing op voltijdswerknemers.",
+          "cumulatief": "nee",
+          "toepassingsperiodes-type": "altijd",
+          "afbouwregeling": "nee",
+          "per": "hour"
+        }
+      ],
+      "hoeveel-vakantiebijslag/percentage-van-periodeloon": true,
+      "hoeveel-vakantiebijslag/percentage-van-periodeloon/percentage": "8.25",
+      "welke-reiskostenvergoedingen-kent-jouw-onderneming/eigen-vervoer": true,
+      "reiskostenvergoeding-eigen-vervoer-type": "standaard-tarief",
+      "reiskostenvergoeding-eigen-vervoer-voorwaarden": "wordt per dienst uitbetaald. ",
+      "vergoeding-reistijd": "nee",
+      "vergoeding-stand-by-piket-consignatie-bereikbaarheidsdiensten": "nee",
+      "vergoeding-zorgverzekering": "nee",
+      "thuiswerkvergoeding": "nee",
+      "mobiliteitsregeling": "nee",
+      "kostenvergoedingen/geen": true,
+      "eenmalige-uitkeringen-bekend": "nee",
+      "vaste-uitkering-van-toepassing": "nee",
+      "jubileumuitkering-van-toepassing": "nee",
+      "variabele-uitkering-van-toepassing": "nee",
+      "wachtdagen": "nee",
+      "adv-regeling": "nee",
+      "vakantiedagen/type": "day",
+      "vakantiedagen/aantal": "25",
+      "vakantiedagen/tijdvak": "year",
+      "extra-vakantiedagen-specifiek/duur-dienstverband": true,
+      "extra-vakantiedagen-specifiek/duur-dienstverband/dagen": "1",
+      "extra-vakantiedagen-specifiek/duur-dienstverband/jaar": "10",
+      "bijzonder-verlof": "ja",
+      "bijzonder-verlof_ja_namelijk": "op grond van wet",
+      "tijd-voor-tijd": "nee",
+      "wazo-aanvulling": "nee",
+      "verplichte-aanwending-verlof": "nee",
+      "welke-feestdagen": "Nieuwjaarsdag\nTweede Paasdag\nKoningsdag\nBevrijdingsdag (5 mei) in lustrumjaar\nHemelvaartsdag\nTweede Pinksterdag\nEerste Kerstdag (25 december)\nTweede Kerstdag (26 december)\n",
+      "feestdagen-niet-elk-jaar": "ja",
+      "aantal-feestdagen": "7",
+      "persoonlijke-feestdagen": "nee",
+      "feestdagen-niet-elk-jaar_voorwaarden": "Bevrijdingsdag (5 mei) in lustrumjaar dus 1x per 5 jaar. ",
+      "waarde-verlofdag": "nee",
+      "individueel-keuzebudget": "nee",
+      "pensioenregeling": "ja",
+      "werkgeverspremie-percentage": "19.09",
+      "pensioen-franchise": "nee",
+      "duurzame-inzetbaarheid-regelingen/opleidingen/budget": "nee-gemiddeld",
+      "vitaliteit-gezondheid-regelingen/geen": true,
+      "duurzame-inzetbaarheid-regelingen/geen": true,
+      "verplichte-scholing": "nee",
+      "verplichte-scholing-tijd-type": "hour",
+      "duurzame-samenleving-budget": "nee-gemiddeld",
+      "aanvullende-sociale-zekerheidsregelingen/geen": true,
+      "overige-regelingen-ja-nee": "nee"
+    }
+  }
+}
