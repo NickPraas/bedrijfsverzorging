@@ -3,20 +3,20 @@
   "sourceType": "builtin-cao",
   "title": "TODO",
   "companyName": "TODO",
-  "caoName": "TODO",
+  "caoName": "Hoveniersbedrijf",
   "validFrom": "TODO",
   "validTo": "TODO",
   "source": {
-    "label": "TODO",
+    "label": "AFAS-export loonschaalregels (HoveniersbedrijfUurlonen.xlsx) — TODO: vervangen door cao-bronvermelding",
     "publishedAt": "TODO",
     "url": "TODO",
     "salaryTablePages": []
   },
-  "workingHoursPerWeek": 0,
-  "normalHoursPerDay": 0,
+  "workingHoursPerWeek": 37,
+  "normalHoursPerDay": 7.4,
   "overtimeAfterHoursPerDay": 0,
-  "holidayAllowancePercent": 0,
-  "vacationHoursPerYear": 0,
+  "holidayAllowancePercent": 8,
+  "vacationHoursPerYear": 192.4,
   "holidayCountPerYear": 0,
   "paidBreaks": false,
   "pension": {
@@ -45,9 +45,263 @@
     "pension": false
   },
   "functions": [],
-  "salaryGroups": [],
+  "salaryGroups": [
+    {
+      "id": "hulpkrachten",
+      "label": "Hulpkrachten",
+      "steps": [
+        {
+          "id": "leeftijd-tot-16",
+          "label": "Tot 16 jaar",
+          "hourlyWage": 4.5,
+          "ageFrom": 0,
+          "ageTo": 15
+        },
+        {
+          "id": "leeftijd-16",
+          "label": "16 jaar",
+          "hourlyWage": 5.17,
+          "ageFrom": 16,
+          "ageTo": 16
+        },
+        {
+          "id": "leeftijd-17",
+          "label": "17 jaar",
+          "hourlyWage": 5.92,
+          "ageFrom": 17,
+          "ageTo": 17
+        },
+        {
+          "id": "leeftijd-18",
+          "label": "18 jaar",
+          "hourlyWage": 7.5,
+          "ageFrom": 18,
+          "ageTo": 18
+        },
+        {
+          "id": "leeftijd-19",
+          "label": "19 jaar",
+          "hourlyWage": 8.99,
+          "ageFrom": 19,
+          "ageTo": 19
+        },
+        {
+          "id": "leeftijd-20",
+          "label": "20 jaar",
+          "hourlyWage": 11.99,
+          "ageFrom": 20,
+          "ageTo": 20
+        },
+        {
+          "id": "leeftijd-21-plus",
+          "label": "21 jaar en ouder",
+          "hourlyWage": 14.99,
+          "ageFrom": 21
+        }
+      ]
+    },
+    {
+      "id": "scale-i",
+      "label": "Schaal I",
+      "steps": [
+        {
+          "id": "1",
+          "label": "Trede 1",
+          "hourlyWage": 15.24
+        },
+        {
+          "id": "2",
+          "label": "Trede 2",
+          "hourlyWage": 15.52
+        },
+        {
+          "id": "3",
+          "label": "Trede 3",
+          "hourlyWage": 15.81
+        },
+        {
+          "id": "4",
+          "label": "Trede 4",
+          "hourlyWage": 15.97
+        },
+        {
+          "id": "5",
+          "label": "Trede 5",
+          "hourlyWage": 16.27
+        },
+        {
+          "id": "6",
+          "label": "Trede 6",
+          "hourlyWage": 16.57
+        },
+        {
+          "id": "7",
+          "label": "Trede 7",
+          "hourlyWage": 16.88
+        },
+        {
+          "id": "8",
+          "label": "Trede 8",
+          "hourlyWage": 17.2
+        },
+        {
+          "id": "9",
+          "label": "Trede 9",
+          "hourlyWage": 17.52
+        }
+      ]
+    },
+    {
+      "id": "scale-ii",
+      "label": "Schaal II",
+      "steps": [
+        {
+          "id": "1",
+          "label": "Trede 1",
+          "hourlyWage": 16.27
+        },
+        {
+          "id": "2",
+          "label": "Trede 2",
+          "hourlyWage": 16.57
+        },
+        {
+          "id": "3",
+          "label": "Trede 3",
+          "hourlyWage": 16.88
+        },
+        {
+          "id": "4",
+          "label": "Trede 4",
+          "hourlyWage": 17.2
+        },
+        {
+          "id": "5",
+          "label": "Trede 5",
+          "hourlyWage": 17.52
+        },
+        {
+          "id": "6",
+          "label": "Trede 6",
+          "hourlyWage": 17.85
+        },
+        {
+          "id": "7",
+          "label": "Trede 7",
+          "hourlyWage": 18.18
+        },
+        {
+          "id": "8",
+          "label": "Trede 8",
+          "hourlyWage": 18.52
+        },
+        {
+          "id": "9",
+          "label": "Trede 9",
+          "hourlyWage": 18.87
+        }
+      ]
+    },
+    {
+      "id": "scale-iii",
+      "label": "Schaal III",
+      "steps": [
+        {
+          "id": "1",
+          "label": "Trede 1",
+          "hourlyWage": 17.52
+        },
+        {
+          "id": "2",
+          "label": "Trede 2",
+          "hourlyWage": 17.85
+        },
+        {
+          "id": "3",
+          "label": "Trede 3",
+          "hourlyWage": 18.18
+        },
+        {
+          "id": "4",
+          "label": "Trede 4",
+          "hourlyWage": 18.52
+        },
+        {
+          "id": "5",
+          "label": "Trede 5",
+          "hourlyWage": 18.87
+        },
+        {
+          "id": "6",
+          "label": "Trede 6",
+          "hourlyWage": 19.22
+        },
+        {
+          "id": "7",
+          "label": "Trede 7",
+          "hourlyWage": 19.58
+        },
+        {
+          "id": "8",
+          "label": "Trede 8",
+          "hourlyWage": 19.95
+        }
+      ]
+    },
+    {
+      "id": "scale-iv",
+      "label": "Schaal IV",
+      "steps": [
+        {
+          "id": "1",
+          "label": "Trede 1",
+          "hourlyWage": 18.52
+        },
+        {
+          "id": "2",
+          "label": "Trede 2",
+          "hourlyWage": 18.87
+        }
+      ]
+    }
+  ],
   "allowances": [],
   "reviewItems": [
-    { "kind": "source-condition", "category": "Bron", "level": "review", "text": "Dit profiel is nog niet ingevuld vanuit een cao-bron. Alle waarden zijn placeholders (TODO/0/lege lijst)." }
+    {
+      "kind": "source-condition",
+      "category": "Bron",
+      "level": "review",
+      "text": "Loontabellen zijn overgenomen uit een AFAS-export (HoveniersbedrijfUurlonen.xlsx), niet uit de cao-tekst. Nog te verifieren tegen de gepubliceerde cao."
+    },
+    {
+      "kind": "source-condition",
+      "category": "Bron",
+      "level": "review",
+      "text": "De loonschaal-export lijkt onvolledig: schaal IV bevat slechts 2 treden terwijl schaal I/II 9 en schaal III 8 treden hebben. Controleer of de export is afgekapt."
+    },
+    {
+      "kind": "source-condition",
+      "category": "Aanname",
+      "level": "review",
+      "text": "Hulpkrachtlonen zijn leeftijdsafhankelijk en zijn vastgelegd als afzonderlijke treden per leeftijdsklasse. De tool selecteert deze niet automatisch op basis van de leeftijd van de medewerker."
+    },
+    {
+      "kind": "source-condition",
+      "category": "Aanname",
+      "level": "review",
+      "text": "Arbeidsduur 37 uur per week opgegeven door gebruiker. normalHoursPerDay (7,4) is afgeleid door te delen door 5 werkdagen; niet geverifieerd tegen de cao. vacationHoursPerYear (192,4) is berekend als 26 dagen x 7,4 uur."
+    },
+    {
+      "kind": "source-condition",
+      "category": "Bron",
+      "level": "review",
+      "text": "Nog niet ingevuld: arbeidsduur, pensioen, toeslagen, feestdagen, ziekengeld, functies en overige arbeidsvoorwaarden. Vergelijkingen op deze onderdelen zijn onbetrouwbaar."
+    },
+    {
+      "kind": "source-condition",
+      "category": "Bron",
+      "level": "review",
+      "text": "overtimeAfterHoursPerDay is nog niet ingevuld; overwerkberekeningen zijn daardoor onbetrouwbaar."
+    }
   ]
 }
