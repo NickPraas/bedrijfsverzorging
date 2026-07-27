@@ -4,8 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node src/app/server.mjs",
-    "start:env": "node --env-file=.env src/app/server.mjs"
+    "start": "node --env-file=.env src/app/server.mjs"
   },
   "dependencies": {}
 }

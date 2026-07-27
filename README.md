@@ -7,7 +7,12 @@ Er zitten geen echte API-sleutels of lokale reviewbeslissingen in.
 
 Vereist: Node.js 20 of nieuwer.
 
+**`.env` is verplicht.** `npm start` leest de omgevingsvariabelen in met Node's `--env-file=.env`
+(zie `package.json`) — zonder dat bestand stopt de app meteen met een foutmelding ("`.env: not
+found`"). Maak het bestand aan, ook als je verder niets invult:
+
 ```powershell
+Copy-Item .env.example .env
 npm start
 ```
 
@@ -17,19 +22,17 @@ Open daarna:
 http://127.0.0.1:3045/gelijkwaardig-belonen
 ```
 
-## Met eigen Inlenersbeloning API-token
+Zonder ingevulde tokens draait de app ook, maar dan is alleen de ingebouwde voorbeeld-CAO
+beschikbaar en werkt de AFAS-koppeling niet.
+
+## Met eigen Inlenersbeloning API-token of AFAS-koppeling
+
+Vul in je `.env` de gewenste waarden in (zie `.env.example` voor alle opties, waaronder
+`INLENERS_API_TOKEN` en de `AFAS_*`-variabelen) en start (opnieuw) met:
 
 ```powershell
-Copy-Item .env.example .env
+npm start
 ```
-
-Vul daarna in `.env` de waarde `INLENERS_API_TOKEN` in en start met:
-
-```powershell
-npm run start:env
-```
-
-Zonder token draait de app ook, maar dan is alleen de ingebouwde voorbeeld-CAO beschikbaar.
 
 ## Inhoud
 
