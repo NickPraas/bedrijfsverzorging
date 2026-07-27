@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AFAS plaatsing-demo</title>
+    <link rel="stylesheet" href="/plaatsing-demo/assets/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <div class="demo-banner">
+        DEMO — beperkte scope, geen productie-implementatie. Bedoeld om de flow te laten zien
+        aan de klant. Zie PLAN.md, sectie "Demo-scope" voor wat hier bewust is weggelaten
+        (klant→cao-matching, accordeer-workflow met snapshots, idempotentie, correcties, echte
+        gebruikersidentiteit).
+      </div>
+
+      <header class="app-header">
+        <div>
+          <p class="eyebrow">AFAS</p>
+          <h1>Plaatsing-demo: ophalen &rarr; berekenen &rarr; terugschrijven</h1>
+          <p class="subtitle">Toont de flow van een AFAS-plaatsing naar een teruggeschreven bedrag, met dry-run en expliciete bevestiging.</p>
+        </div>
+      </header>
+
+      <section class="step-section">
+        <p class="step-label">Stap 1</p>
+        <h2>Plaatsing ophalen</h2>
+        <p class="section-note">Haalt rijen op uit de geconfigureerde AFAS GetConnector. Kolomherkenning is een best gok — controleer bij twijfel de volledige ruwe rij.</p>
+        <div class="header-actions">
+          <button id="loadButton" class="primary-button" type="button">Haal plaatsingen op</button>
+          <span id="loadStatus" class="status-chip pending">Nog niet geladen</span>
+        </div>
+        <div class="table-wrap">
+          <table id="placementsTable">
+            <thead>
+              <tr>
+                <th>Id</th>
+                <th>Medewerker (best gok)</th>
+                <th>Klant (best gok)</th>
+                <th>Begindatum</th>
+                <th>Einddatum</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="placementsBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="step-section">
+        <p class="step-label">Stap 2</p>
+        <h2>Bedrag berekenen (DEMO-waarde)</h2>
+        <p class="section-note">Fictieve, vereenvoudigde waarde — geen echte cao-berekening. Alleen om de flow te tonen.</p>
+        <p id="selectedPlacement" class="field-meta">Nog geen plaatsing geselecteerd.</p>
+        <button id="calculateButton" class="secondary-button" type="button" disabled>Berekenen</button>
+        <div id="calculationResult" class="result-box" hidden></div>
+      </section>
+
+      <section class="step-section">
+        <p class="step-label">Stap 3</p>
+        <h2>Dry-run</h2>
+        <p class="section-note">Toont de exacte payload, doel-URL, connectornaam en afgeleide omgeving. Er wordt nog niets verstuurd.</p>
+        <button id="dryRunButton" class="secondary-button" type="button" disabled>Toon dry-run</button>
+        <div id="dryRunResult" class="result-box" hidden></div>
+      </section>
+
+      <section class="step-section">
+        <p class="step-label">Stap 4</p>
+        <h2>Versturen</h2>
+        <p class="section-note">Alleen mogelijk als de dry-run is getoond en de afgeleide omgeving "test" is. Vereist expliciete bevestiging.</p>
+        <label class="confirm-line">
+          <input id="confirmCheckbox" type="checkbox" disabled />
+          Ik heb de dry-run gecontroleerd en wil dit echt versturen naar de AFAS-testomgeving.
+        </label>
+        <button id="sendButton" class="primary-button" type="button" disabled>Verstuur naar AFAS</button>
+        <div id="sendResult" class="result-box" hidden></div>
+      </section>
+    </main>
+    <script src="/plaatsing-demo/assets/app.js"></script>
+  </body>
+</html>
