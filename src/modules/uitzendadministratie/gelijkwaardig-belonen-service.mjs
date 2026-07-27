@@ -13,7 +13,20 @@ import {
 const MODULE_DIR = dirname(fileURLToPath(import.meta.url));
 const FEATURE_DIR = join(MODULE_DIR, "gelijkwaardig-belonen");
 const FRONTEND_DIR = join(FEATURE_DIR, "frontend");
-const BUILTIN_PROFILE_PATH = join(FEATURE_DIR, "bedrijfsverzorging-2026.json");
+const BUILTIN_PROFILES_DIR = join(FEATURE_DIR, "builtin-profiles");
+const DEFAULT_BUILTIN_PROFILE_ID = "cao-bedrijfsverzorgingsdiensten-2026";
+const SOURCE_COVERAGE_LABELS = {
+  workingTime: "Arbeidstijd en pauzes",
+  allowances: "Toeslagen",
+  vacation: "Vakantie-uren en feestdagen",
+  specialLeave: "Bijzonder verlof",
+  sickPay: "Loondoorbetaling bij ziekte",
+  reimbursements: "Vergoedingen",
+  sustainable: "Duurzame inzetbaarheid",
+  insurance: "Verzekeringen",
+  other: "Overige voorwaarden",
+  pension: "Pensioen"
+};
 const API_TIMEOUT_MS = 15_000;
 const CATALOG_CACHE_MS = 5 * 60 * 1000;
 const PROFILE_CACHE_MS = 15 * 60 * 1000;
@@ -28,7 +41,7 @@ const REVIEW_AUDIT_PATH = join(REVIEW_DECISION_DATA_ROOT, "review-decision-audit
 const REVIEW_NOTE_MAX_LENGTH = 1_000;
 
 let frontendCache = null;
-let builtinProfileCache = null;
+let builtinProfilesCache = null;
 let catalogCache = null;
 const profileCache = new Map();
 let reviewStoreWriteQueue = Promise.resolve();
@@ -145,11 +158,31 @@ function apiConfig() {
   };
 }
 
-function loadBuiltinProfile() {
-  if (!builtinProfileCache) {
-    builtinProfileCache = prepareBuiltinProfile(JSON.parse(fs.readFileSync(BUILTIN_PROFILE_PATH, "utf8")));
+// Laadt elk *.json-bestand in builtin-profiles/ als een los ingebouwd profiel — een nieuw
+// bestand daar neerzetten is genoeg om het in de catalogus te laten verschijnen, zonder dat
+// hier iets aan de code hoeft te wijzigen. Zie builtin-profiles/INVULINSTRUCTIE.md.
+function loadBuiltinProfiles() {
+  if (builtinProfilesCache) return builtinProfilesCache;
+  const map = new Map();
+  const files = fs.existsSync(BUILTIN_PROFILES_DIR)
+    ? fs.readdirSync(BUILTIN_PROFILES_DIR).filter((name) => name.toLowerCase().endsWith(".json")).sort()
+    : [];
+  for (const file of files) {
+    const parsed = JSON.parse(fs.readFileSync(join(BUILTIN_PROFILES_DIR, file), "utf8"));
+    const profile = prepareBuiltinProfile(parsed);
+    if (!clean(profile.id)) continue;
+    map.set(clean(profile.id), profile);
   }
-  return builtinProfileCache;
+  builtinProfilesCache = map;
+  return builtinProfilesCache;
+}
+
+function listBuiltinProfiles() {
+  return [...loadBuiltinProfiles().values()];
+}
+
+function getBuiltinProfile(id) {
+  return loadBuiltinProfiles().get(clean(id)) || null;
 }
 
 function loadFrontendFiles() {
@@ -231,27 +264,31 @@ async function fetchApiProfile(item) {
   return profile;
 }
 
+function builtinCatalogEntry(builtin) {
+  return {
+    id: builtin.id,
+    sourceType: builtin.sourceType,
+    title: builtin.title,
+    companyName: builtin.companyName,
+    caoName: builtin.caoName,
+    validFrom: builtin.validFrom,
+    validTo: builtin.validTo
+  };
+}
+
 async function fetchCatalog({ force = false } = {}) {
   const now = Date.now();
   if (!force && catalogCache && now - catalogCache.loadedAt < CATALOG_CACHE_MS) return catalogCache.payload;
 
-  const builtin = loadBuiltinProfile();
+  const builtins = listBuiltinProfiles();
   if (!apiConfig().token) {
     const payload = {
       ok: true,
       apiConfigured: false,
       loadedAt: new Date().toISOString(),
-      profiles: [{
-        id: builtin.id,
-        sourceType: builtin.sourceType,
-        title: builtin.title,
-        companyName: builtin.companyName,
-        caoName: builtin.caoName,
-        validFrom: builtin.validFrom,
-        validTo: builtin.validTo
-      }],
+      profiles: builtins.map(builtinCatalogEntry),
       companies: [],
-      warnings: ["Inlenersbeloning API is niet geconfigureerd; alleen het ingebouwde cao-profiel is beschikbaar."]
+      warnings: ["Inlenersbeloning API is niet geconfigureerd; alleen de ingebouwde cao-profielen zijn beschikbaar."]
     };
     catalogCache = { loadedAt: now, payload };
     return payload;
@@ -307,18 +344,7 @@ async function fetchCatalog({ force = false } = {}) {
     ok: true,
     apiConfigured: Boolean(apiConfig().token),
     loadedAt: new Date().toISOString(),
-    profiles: [
-      {
-        id: builtin.id,
-        sourceType: builtin.sourceType,
-        title: builtin.title,
-        companyName: builtin.companyName,
-        caoName: builtin.caoName,
-        validFrom: builtin.validFrom,
-        validTo: builtin.validTo
-      },
-      ...apiProfiles
-    ],
+    profiles: [...builtins.map(builtinCatalogEntry), ...apiProfiles],
     companies: companyResults.map(({ company, partners, error }) => ({
       id: clean(company.id),
       name: clean(company.businessName),
@@ -336,8 +362,8 @@ async function fetchCatalog({ force = false } = {}) {
 }
 
 async function loadProfile(id) {
-  const builtin = loadBuiltinProfile();
-  if (clean(id) === builtin.id) return builtin;
+  const builtin = getBuiltinProfile(id);
+  if (builtin) return builtin;
 
   const cached = profileCache.get(clean(id));
   if (cached && Date.now() - cached.loadedAt < PROFILE_CACHE_MS) return cached.profile;
@@ -382,6 +408,26 @@ async function readJsonBody(request) {
   }
 }
 
+// Een handmatig vastgelegd profiel (sourceType "builtin-cao") is nooit tegen een live externe
+// bron gecontroleerd, ook niet als sourceCoverage overal op true staat. Dit is een permanent,
+// altijd getoond kenmerk — in tegenstelling tot comparison.status, dat alleen "review" wordt
+// zolang er daadwerkelijk gegevens ontbreken (zie coverage.blockingCount in comparison-engine).
+// Zie de uitleg bij deze wijziging voor de afweging die hierin is gemaakt.
+function manualSourceWarnings(profiles) {
+  return asArray(profiles).filter((profile) => profile?.sourceType === "builtin-cao").map((profile) => {
+    const coverage = profile.sourceCoverage || {};
+    const missingCoverageAreas = Object.entries(SOURCE_COVERAGE_LABELS)
+      .filter(([key]) => coverage[key] !== true)
+      .map(([, label]) => label);
+    return {
+      profileId: profile.id,
+      profileTitle: profile.title,
+      companyName: profile.companyName,
+      missingCoverageAreas
+    };
+  });
+}
+
 function applyReviewDecisions(comparison, profiles) {
   const store = readReviewDecisions();
   const profileById = new Map(profiles.map((profile) => [profile.id, profile]));
@@ -413,6 +459,7 @@ function applyReviewDecisions(comparison, profiles) {
       ? `${blockingReviewItems.length} bronpunt(en) en ${comparison.coverage?.blockingCount || 0} ${comparison.coverage?.blockingCount === 1 ? "dekkingsonderdeel" : "dekkingsonderdelen"} vragen controle.`
       : "Alle gebruikte voorwaarden zijn automatisch gewaardeerd of aantoonbaar geaccordeerd."
   });
+  comparison.manualSourceWarnings = manualSourceWarnings(profiles);
   return comparison;
 }
 
@@ -504,7 +551,7 @@ function renderPage(accessContext, csrfToken, embedded) {
     displayName: clean(principal.displayName || principal.username),
     canManageReviews: Boolean(accessContext?.hasPermission?.("gelijkwaardig_belonen.manage")),
     embedded: Boolean(embedded),
-    defaultProfileId: loadBuiltinProfile().id
+    defaultProfileId: getBuiltinProfile(DEFAULT_BUILTIN_PROFILE_ID)?.id || listBuiltinProfiles()[0]?.id || ""
   };
   const contextScript = `<script>window.__GELIJKWAARDIG_CONTEXT__=${JSON.stringify(context).replace(/</g, "\\u003c")};</script>`;
   return bundle.indexHtml.replace("</head>", `${contextScript}\n</head>`);

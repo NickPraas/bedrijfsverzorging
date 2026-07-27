@@ -120,8 +120,13 @@ function renderProfileOptions(side, preferredProfileId = "", load = true) {
 
 function renderCatalogSelections() {
   buildCaoGroups();
-  const builtinId = ctx.defaultProfileId || state.catalog.profiles[0]?.id || "";
-  const apiId = state.catalog.profiles.find((item) => item.sourceType === "inlenersbeloning-api")?.id || builtinId;
+  const builtinProfiles = state.catalog.profiles.filter((item) => item.sourceType === "builtin-cao");
+  const builtinId = ctx.defaultProfileId || builtinProfiles[0]?.id || state.catalog.profiles[0]?.id || "";
+  const apiProfile = state.catalog.profiles.find((item) => item.sourceType === "inlenersbeloning-api");
+  const otherBuiltin = builtinProfiles.find((item) => item.id !== builtinId);
+  // Zonder Inlenersbeloning-API is er geen "te evenaren" profiel van buiten — val dan terug op
+  // een tweede ingebouwd profiel (indien aanwezig) zodat er direct twee cao's te vergelijken zijn.
+  const apiId = apiProfile?.id || otherBuiltin?.id || builtinId;
   for (const [side, defaultId] of [["left", builtinId], ["right", apiId]]) {
     const currentProfileId = byId(`${side}Profile`).value || defaultId;
     const selectedGroup = groupForProfile(currentProfileId);
@@ -485,11 +490,25 @@ function renderCoverage(result) {
   </tr>`).join("");
 }
 
+function renderManualSourceWarnings(result) {
+  const warnings = result.manualSourceWarnings || [];
+  const banner = byId("manualSourceBanner");
+  banner.hidden = !warnings.length;
+  if (!warnings.length) return;
+  banner.innerHTML = warnings.map((item) => {
+    const missingText = item.missingCoverageAreas.length
+      ? `Nog niet onderbouwd: ${item.missingCoverageAreas.join(", ")}.`
+      : "Alle onderdelen zijn ingevuld, maar dat is niet hetzelfde als geverifieerd tegen een externe bron.";
+    return `<p><strong>${escapeHtml(item.companyName || item.profileTitle)}</strong> is handmatig vastgelegd en niet tegen een externe bron geverifieerd. ${escapeHtml(missingText)} Gebruik dit niet als enige onderbouwing voor een automatische mutatie.</p>`;
+  }).join("");
+}
+
 function renderComparison(result) {
   state.lastResult = result;
   byId("emptyResult").hidden = true;
   byId("resultSummary").hidden = false;
   byId("resultDetails").hidden = false;
+  renderManualSourceWarnings(result);
   const blockers = (result.reviewItems || []).filter((item) => item.level === "review");
   const status = result.status === "equivalent" ? { label: "Pakket toereikend", css: "good" } : result.status === "review" ? { label: "Nog niet definitief", css: "review" } : { label: "Aanvulling nodig", css: "bad" };
   byId("resultStatus").textContent = status.label;

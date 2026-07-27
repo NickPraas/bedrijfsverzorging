@@ -1,0 +1,53 @@
+{
+  "id": "cao-hoveniersbedrijf-2026",
+  "sourceType": "builtin-cao",
+  "title": "TODO",
+  "companyName": "TODO",
+  "caoName": "TODO",
+  "validFrom": "TODO",
+  "validTo": "TODO",
+  "source": {
+    "label": "TODO",
+    "publishedAt": "TODO",
+    "url": "TODO",
+    "salaryTablePages": []
+  },
+  "workingHoursPerWeek": 0,
+  "normalHoursPerDay": 0,
+  "overtimeAfterHoursPerDay": 0,
+  "holidayAllowancePercent": 0,
+  "vacationHoursPerYear": 0,
+  "holidayCountPerYear": 0,
+  "paidBreaks": false,
+  "pension": {
+    "hasPension": false,
+    "name": "TODO",
+    "employerPercent": 0,
+    "franchise": 0,
+    "maximumPensionableSalary": 0,
+    "correctionFactor": 0,
+    "pensionableEarnings": [],
+    "sourceUrl": "TODO"
+  },
+  "sickPay": [],
+  "conditionalLeaveRules": [],
+  "entitlements": [],
+  "sourceCoverage": {
+    "workingTime": false,
+    "allowances": false,
+    "vacation": false,
+    "specialLeave": false,
+    "sickPay": false,
+    "reimbursements": false,
+    "sustainable": false,
+    "insurance": false,
+    "other": false,
+    "pension": false
+  },
+  "functions": [],
+  "salaryGroups": [],
+  "allowances": [],
+  "reviewItems": [
+    { "kind": "source-condition", "category": "Bron", "level": "review", "text": "Dit profiel is nog niet ingevuld vanuit een cao-bron. Alle waarden zijn placeholders (TODO/0/lege lijst)." }
+  ]
+}
